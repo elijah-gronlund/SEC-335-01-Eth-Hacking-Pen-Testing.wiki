@@ -30,3 +30,6 @@ Time Range
 TTP 
 * Tactics Techniques and Procedures used for ethical hacking  
 
+RAT 
+- Remote Access Trojan 
+
