@@ -21,6 +21,7 @@ First thing I needed to do was simply get the WinPEAS file onto my Windows VM
 - Set-MpPreference -DisableRealtimeMonitoring $true 
 - Set-ExecutionPolicy -ExecutionPolicy Bypass -Scope CurrentUser
 ```
+### Task 1 Deliverables 
 
 - Screenshot of WinPEAS banner and initial execution
 <img width="763" height="437" alt="{11406177-DD5A-4E81-A417-44F03D7C6BFC}" src="https://github.com/user-attachments/assets/3210fd57-a1bd-4062-a92a-b6b5ed0eb198" />
@@ -29,6 +30,8 @@ First thing I needed to do was simply get the WinPEAS file onto my Windows VM
 - Output file saved as winpeas_output_[yourname].txt
 <img width="740" height="491" alt="{08629BD3-68A1-4D0F-BA17-46FF8ACBDB52}" src="https://github.com/user-attachments/assets/195a7b0c-4009-40a6-93e8-d90a96b41217" />
 - Document the command(s) used to run WinPEAS in your Tech Journal
+
+### Task 1 Answers to Questions 
 
 1. What hash algorithm does WinPEAS use for verification? What is the file hash?
 - SHA256 is the hash algorithm that WinPEAs uses for verification, 
@@ -61,4 +64,26 @@ Just a nice little trick I found
 
 `.\Setup-Lab.ps1 -BenignServicePath “./benign-service/benign-service.exe” -ExploitPayloadPath "exploit-payload/exploit-payload.exe" -LabUser "champuser"`
 
+1. Document the bypass method.
+- I believe that powershell was used in ored
+2. Document the 10 vulnerabilities to explain how it elevates privileges. This should explain what specific weakness is being exploited.
+
+# Privilege Escalation Vulnerability Documentation
+
+| # | Vulnerability | How It Elevates Privileges (Specific Weakness) | Exploitation Resources | How to Exploit (Summary) | How to Fix (Summary) |
+|---|---|---|---|---|---|
+| 1 | Unquoted Service path | This elevates privilege by having an executable placed inside of an unprotected file path in one of the higher level directories in the path. This will then cause the system to execute that executable instead of the original path | [Mitre](https://attack.mitre.org/techniques/T1574/009/) | This can be exploited if there is an unquoted service path, then an attacker will be able to execute malicious payloads by placing them in vulnerable file path references. This is done by placing the executable in a higher level directory in order for windows to execute the malicious executable. The example used in this article explained it as so. If there is a shortcut with a path of C:\programfiles\myapp.exe they can create a program at C:\program.exe that will run instead. | This can easily be fixed by ensuring that all file paths have quotes placed around them in order to prevent this hijacking. |
+| 2 |  |  |  |  |  |
+| 3 |  |  |  |  |  |
+| 4 |  |  |  |  |  |
+| 5 |  |  |  |  |  |
+| 6 |  |  |  |  |  |
+| 7 |  |  |  |  |  |
+| 8 |  |  |  |  |  |
+| 9 |  |  |  |  |  |
+| 10 |  |  |  |  |  |
+
+3. Provide links to  resources that show how to exploit the vulnerabilities.
+4. Write a short summary on how to exploit each vulnerability.
+5. Write a short summary on how to fix each vulnerability.
 
