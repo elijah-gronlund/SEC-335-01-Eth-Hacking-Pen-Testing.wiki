@@ -33,10 +33,12 @@ First thing I needed to do was simply get the WinPEAS file onto my Windows VM
 1. What hash algorithm does WinPEAS use for verification? What is the file hash?
 - SHA256 is the hash algorithm that WinPEAs uses for verification, 
 <img width="891" height="61" alt="{A1023764-12B7-4B10-A313-6E2CA669F79F}" src="https://github.com/user-attachments/assets/ad4481b4-aeab-4e9e-a68f-d24954ea0713" />
+
 2.What does the RED/YELLOW/GREEN color coding indicate?
 - Red means special privilege over an object or misconfiguration 
 - Green means protection is enabled or configuration is correct
 - Yellow is indicating that something is linked  
+
 3.How long did the full scan take? What factors affect scan duration?
 - The scan took a good bit of time around 5 minutes, The resources that the VM has access to will dictate how fast the scan is able to complete as well as the scope of the scan. 
 
