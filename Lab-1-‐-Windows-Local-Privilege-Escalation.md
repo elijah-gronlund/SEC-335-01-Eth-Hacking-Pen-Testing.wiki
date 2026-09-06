@@ -42,5 +42,23 @@ First thing I needed to do was simply get the WinPEAS file onto my Windows VM
 3.How long did the full scan take? What factors affect scan duration?
 - The scan took a good bit of time around 5 minutes, The resources that the VM has access to will dictate how fast the scan is able to complete as well as the scope of the scan. 
 
+---
+
+## Task 2 Setup Vulnerable VM 
+
+- First Step here is to navigate to Canvas on our windows VM. then download the Zip file called `winlocalpriv_escalation.zip` The password to unzip this file will be `password`
+
+- Now we are going to open up a PowerShell prompt within the now unzipped file, I like to do this by simply typing PowerShell into the file explorer path bar,
+<img width="992" height="247" alt="image" src="https://github.com/user-attachments/assets/29e0bd05-0e21-470f-9bad-c96677f6ebde" />
+
+leading to it opening up a PowerShell prompt
+
+<img width="880" height="345" alt="image" src="https://github.com/user-attachments/assets/ba51181b-e137-40a2-bfbc-09d1c194f28c" />
+
+Just a nice little trick I found 
+
+- Now we are going to be running the following command in order to create 10 new vulnerabilities we can then exploit. 
+
+`.\Setup-Lab.ps1 -BenignServicePath “./benign-service/benign-service.exe” -ExploitPayloadPath "exploit-payload/exploit-payload.exe" -LabUser "champuser"`
 
 
