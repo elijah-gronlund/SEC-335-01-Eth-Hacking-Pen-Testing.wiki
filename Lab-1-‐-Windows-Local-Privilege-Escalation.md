@@ -146,6 +146,12 @@ the `jobs` at the end is to check and verify
 <img width="977" height="857" alt="image" src="https://github.com/user-attachments/assets/3e31bbe8-eac2-4d75-ad21-6fea1cb20c26" />
 
 - Now we can see in plaintext passwords for many many different critical accounts for windows security 
+- Now we can test these credentials with the command `runas /user:Administrator cmd.exe`
+- Now enter the password you found and you will be able to login
+- Proof of login
+
+<img width="693" height="277" alt="image" src="https://github.com/user-attachments/assets/d79d1d2d-ded4-4146-9d2d-6ed3a6dc91ec" />
+
 ---
 
 ### Exploit 2 AlwaysInstallElevated 
