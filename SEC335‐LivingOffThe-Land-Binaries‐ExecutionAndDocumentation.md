@@ -1,7 +1,6 @@
 ### This lab will be focusing on exploring the LOLBINS on my machine and understanding how they work and what threat actors can gain from them. 
 
 ---
-
 ## LOLBins Table
 | # | Binary | Legitimate Function | Observed Abuse | ATT&CK ID(s) |
 |---|---|---|---|---|
