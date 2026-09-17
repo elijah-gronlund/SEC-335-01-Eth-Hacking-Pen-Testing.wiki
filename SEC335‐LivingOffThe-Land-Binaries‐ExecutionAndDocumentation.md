@@ -16,3 +16,8 @@
 | 10 | **whoami.exe** | `C:\Windows\System32\whoami.exe` | Displays the current user's username, domain, security identifier (SID), and privilege level | Run after gaining access or moving laterally to confirm the current account's identity, privilege level, and group memberships | **T1033** |
 | 11 | **ipconfig.exe** | `C:\Windows\System32\ipconfig.exe` | Displays the system's TCP/IP configuration, including IP address, gateway, DNS servers, and network interfaces | The full-detail flag (`ipconfig /all`) is used to map out network configuration and orient within the victim's environment | **T1016** |
 | 12 | **ping.exe** | `C:\Windows\System32\ping.exe` | A native utility that tests network reachability between hosts using ICMP echo requests | Used in a scripted or manual sweep (e.g., `ping -n 1 <IP>`) to identify live hosts during internal network reconnaissance | **T1016.001** |
+
+
+
+---
+
