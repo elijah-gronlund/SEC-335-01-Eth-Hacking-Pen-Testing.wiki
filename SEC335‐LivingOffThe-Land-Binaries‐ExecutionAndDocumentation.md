@@ -18,4 +18,15 @@
 | 12 | **ping.exe** | `C:\Windows\System32\ping.exe` | Basic connectivity-testing utility that sends ICMP echo requests. | `ping -n 1 <IP>` is used repeatedly to sweep the internal network and map out which hosts are reachable. | **T1016.001** |
 
 ---
+### Questions 
+1. Which LOLBin appears in both advisories? 
+- There are many different LOLBins that appear in both however most of them did not have command examples. There were 11 that I found in both that did in fact have command examples. Those 11 being the following. wmic, ntdsutil, netsh, PowerShell, net, cmd.exe, tasklist, whoami, netstat, ping, and ipconfig.
+2. Why do state-sponsored actors prefer LOLBins over custom malware? 
+- Stat Sponsored actors prefer LOLBins over custom malware because for custom malware you have to install it and find a way to execute it without being detected by security measures. Meanwhile LOLBins come already pre installed on the system and are trusted so this way a stat actor can simply run them and blend into regular computer traffic instead of sticking out like a sore thumb when using the custom malware. No fancy setup or build just run them. 
+3. What is the "living off the land" naming convention based on?
+- This naming convention is based off of attackers utilizing the tools and resources around them in order to survive. It is about repurposing the tools and commands around you in order to use them for malicious activity instead of what maybe was intended. It relies on what is already in the box rather then something you have to bring into it.
+
+---
+
+
 
