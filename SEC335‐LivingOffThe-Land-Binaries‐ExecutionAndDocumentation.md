@@ -105,32 +105,40 @@
 
 **MITRE ATT&CK ID and Technique Name:** T1069.001 Permissions Group Discovery: Local Groups, T1069.002 Permissions Group Discovery: Domain Groups <br>
 
-**Photo Evidence:** <br>
+**Photo Evidence:** 
+<img width="695" height="138" alt="image" src="https://github.com/user-attachments/assets/66d7700e-d348-418c-b2fc-d94f4c21eacd" />
+<br>
+<img width="836" height="222" alt="image" src="https://github.com/user-attachments/assets/d4f88a2b-ab06-494b-adc4-4673dab11a3b" />
+<br>
 
-**What it reveals to a threat actor:**
-
----
-
-**Command:** <br>
-
-**Binary:** <br>
-
-**MITRE ATT&CK ID and Technique Name:** <br>
-
-**Photo Evidence:** <br>
-
-**What it reveals to a threat actor:**
+**What it reveals to a threat actor:** This command is one that allows threat actors to see all current user account that hold administrative privileges on the network. It can give a threat actor a list of accounts they can target in order to escalate there permissions and gain access to more privileges. This machine however is not connected to a domain so there is no information regarding that command. 
 
 ---
 
-**Command:** <br>
+**Command:** curl ip-api.com/json/ <br>
 
-**Binary:** <br>
+**Binary:** curl.exe <br>
 
-**MITRE ATT&CK ID and Technique Name:** <br>
+**MITRE ATT&CK ID and Technique Name:**  T1016 System Network Configuration <br>
 
 **Photo Evidence:** <br>
+<img width="1235" height="520" alt="image" src="https://github.com/user-attachments/assets/e0548c40-f67e-4669-b1cf-a6df1f721d74" />
 
-**What it reveals to a threat actor:**
+**What it reveals to a threat actor:** Running this command would allow a threat actor to find out the external IP and find the actual location. the ip-api.com is a 
+geolocation service and using it allows the threat actor to get a JSON block containing the compromised system public data. 
+---
+
+**Command:** ipconfig /all <br>
+
+**Binary:** ipconfig.exe <br>
+
+**MITRE ATT&CK ID and Technique Name:** T1016 System Network Configuration <br>
+
+**Photo Evidence:** <br> 
+<img width="736" height="540" alt="image" src="https://github.com/user-attachments/assets/abc89b42-d529-43fc-b037-b398706e146e" />
+
+**What it reveals to a threat actor:** When a threat actor runs this command it would tell them a great deal of information about the machines network environment, such as the IP address and subnet mask. This would allow the threat actor to ping other computers and identify them. It also tells the threat actor the DNS and DHCP server which are pretty important parts of the networks. 
+---
+
 
 
