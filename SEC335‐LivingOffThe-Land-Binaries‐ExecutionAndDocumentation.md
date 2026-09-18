@@ -53,43 +53,49 @@
 <img width="1038" height="902" alt="image" src="https://github.com/user-attachments/assets/6a54aaef-fc4c-436f-9412-f38162487647" />
 
 
-**What it reveals to a threat actor:** This shows the threat actor all of 
+**What it reveals to a threat actor:** This shows the threat actor all of current and running process the users has running currently. It also provides what users are running each process. This can give threat actors insight into if security software like windows defender is currently active and running. 
 
 ---
 
-**Command:** <br>
+**Command:** whoami <br>
 
-**Binary:** <br>
+**Binary:** whoami.exe <br>
 
-**MITRE ATT&CK ID and Technique Name:** <br>
+**MITRE ATT&CK ID and Technique Name:** T1033 System Owner/User Discovery <br>
 
 **Photo Evidence:** <br>
+<img width="295" height="117" alt="image" src="https://github.com/user-attachments/assets/8a4fb0f6-026e-4bc4-be17-424e86484636" />
 
-**What it reveals to a threat actor:**
+
+**What it reveals to a threat actor:** This is a very simple one that tells the threat actor some important but very simple information. it shows them the current user and identity they are on the machine is. It also shows current domain/computer name.
 
 ---
 
-**Command:** <br>
+**Command:** netstat -ano <br>
 
-**Binary:** <br>
+**Binary:** netstat.exe <br>
 
-**MITRE ATT&CK ID and Technique Name:** <br>
+**MITRE ATT&CK ID and Technique Name:** T1049 System Network Connections Discovery <br>
 
 **Photo Evidence:** <br>
+<img width="685" height="777" alt="image" src="https://github.com/user-attachments/assets/cb03fc43-cc24-479c-a7c1-514c22376631" />
 
-**What it reveals to a threat actor:**
+
+**What it reveals to a threat actor:** This shows the threat actor all active network connections that the machine has as well as the listening ports and PID that is on the machine. This command allows them to see what services are also exposed to the outside world and could be used and exploited. 
 
 ---
 
-**Command:** <br>
+**Command:** ping -n 1<br>
 
-**Binary:** <br>
+**Binary:** ping.exe <br>
 
-**MITRE ATT&CK ID and Technique Name:** <br>
+**MITRE ATT&CK ID and Technique Name:** T1018 Remote System Discovery <br>
 
-**Photo Evidence:** <br>
+**Photo Evidence:** 
+<img width="526" height="207" alt="image" src="https://github.com/user-attachments/assets/e6989730-a603-45e8-a426-c925a12d57e1" />
+<br>
 
-**What it reveals to a threat actor:**
+**What it reveals to a threat actor:** Even though this command is very simple it is also very powerful.
 
 ---
 
