@@ -95,15 +95,15 @@
 <img width="526" height="207" alt="image" src="https://github.com/user-attachments/assets/e6989730-a603-45e8-a426-c925a12d57e1" />
 <br>
 
-**What it reveals to a threat actor:** Even though this command is very simple it is also very powerful.
+**What it reveals to a threat actor:** Even though this command is very simple it is also very powerful. It is a command that allows the threat actor to verify if the host has network connectivity, while also only creating a low amount of network traffic. The -n 1 flag is one that forces the command to run only 1 ping instead of the regular four making it much harder to detect. 
 
 ---
 
-**Command:** <br>
+**Command:** net group "Domain Admins" /dom | net localgroup administrators <br>
 
-**Binary:** <br>
+**Binary:** net.exe <br>
 
-**MITRE ATT&CK ID and Technique Name:** <br>
+**MITRE ATT&CK ID and Technique Name:** T1069.001 Permissions Group Discovery: Local Groups, T1069.002 Permissions Group Discovery: Domain Groups <br>
 
 **Photo Evidence:** <br>
 
