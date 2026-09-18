@@ -30,5 +30,101 @@
 
 ### Discovery and Reconnaissance LOLBin Execution
 
+**Command** : systeminfo <br>
+
+**Binary** syteminfo.exe <br>
+
+**MITRE ATT&CK ID and Technique Name: T1082 System Information Discovery** <br>
+
+**Photo Evidence:** <br> 
+<img width="992" height="910" alt="image" src="https://github.com/user-attachments/assets/2653c406-ead1-4d2f-9eef-6121075f4e15" />
+
+**What it reveals to a threat actor:** This reveals a ton of different information about the host machine and the configuration data as well as some potential security vulnerabilities that a threat actor would use to try and find an exploit. they could use the OS version, BIOS version, the information regarding domain and more. 
+
+---
+
+**Command:** Tasklist /v <br>
+
+**Binary:** tasklist.exe <br>
+
+**MITRE ATT&CK ID and Technique Name:** T1057 Process Discovery. T1007 System Service Discovery <br>
+
+**Photo Evidence:** <br>
+<img width="1038" height="902" alt="image" src="https://github.com/user-attachments/assets/6a54aaef-fc4c-436f-9412-f38162487647" />
+
+
+**What it reveals to a threat actor:** This shows the threat actor all of 
+
+---
+
+**Command:** <br>
+
+**Binary:** <br>
+
+**MITRE ATT&CK ID and Technique Name:** <br>
+
+**Photo Evidence:** <br>
+
+**What it reveals to a threat actor:**
+
+---
+
+**Command:** <br>
+
+**Binary:** <br>
+
+**MITRE ATT&CK ID and Technique Name:** <br>
+
+**Photo Evidence:** <br>
+
+**What it reveals to a threat actor:**
+
+---
+
+**Command:** <br>
+
+**Binary:** <br>
+
+**MITRE ATT&CK ID and Technique Name:** <br>
+
+**Photo Evidence:** <br>
+
+**What it reveals to a threat actor:**
+
+---
+
+**Command:** <br>
+
+**Binary:** <br>
+
+**MITRE ATT&CK ID and Technique Name:** <br>
+
+**Photo Evidence:** <br>
+
+**What it reveals to a threat actor:**
+
+---
+
+**Command:** <br>
+
+**Binary:** <br>
+
+**MITRE ATT&CK ID and Technique Name:** <br>
+
+**Photo Evidence:** <br>
+
+**What it reveals to a threat actor:**
+
+---
+
+**Command:** <br>
+
+**Binary:** <br>
+
+**MITRE ATT&CK ID and Technique Name:** <br>
+
+**Photo Evidence:** <br>
+
+**What it reveals to a threat actor:**
 
 
