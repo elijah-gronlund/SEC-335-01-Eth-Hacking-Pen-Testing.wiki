@@ -138,6 +138,7 @@ geolocation service and using it allows the threat actor to get a JSON block con
 <img width="736" height="540" alt="image" src="https://github.com/user-attachments/assets/abc89b42-d529-43fc-b037-b398706e146e" />
 
 **What it reveals to a threat actor:** When a threat actor runs this command it would tell them a great deal of information about the machines network environment, such as the IP address and subnet mask. This would allow the threat actor to ping other computers and identify them. It also tells the threat actor the DNS and DHCP server which are pretty important parts of the networks. 
+
 ---
 
 
