@@ -140,13 +140,38 @@ geolocation service and using it allows the threat actor to get a JSON block con
 **What it reveals to a threat actor:** When a threat actor runs this command it would tell them a great deal of information about the machines network environment, such as the IP address and subnet mask. This would allow the threat actor to ping other computers and identify them. It also tells the threat actor the DNS and DHCP server which are pretty important parts of the networks. 
 
 ---
-
+### Questions 
 
 1. Which binary revealed the most useful information for lateral movement? 
-- 
+- I am under the impression that netstat would be the most useful command that we have done here so far. This is because it is a command that reveals all currently established connections and ports. This gives the attacker a lot of information and many different ways that they could take in order to try and exploit this machine further. They can also see what sort of things are exposed on the machine. 
 2. Which binary's output would be most suspicious to a defender? 
--
+- The Curl command is the one that would raise the most suspicion for me as a defender this is because it provides information the average user would not need and the only real useful bit of information to an average user would be the IP address however there are much easier and better ways to find that. Leading me to believe the person running this has malicious intent. 
 3. Why might a threat actor use wmic.exe instead of PowerShell for system queries?
-- 
+- PowerShell is a program that uses Script block logging meaning every string and command you type and execute using it are documented in Windows Event Log. However the program wmic.exe does not use this script block logging. This allows for threat actors to go undetected and the commands they run remain unlogged.
+
+---
+
+## Execution, Download, and Defense Evasion 
+
+**Command:** 
+```
+echo Harmless Certutil LOLBin test > C:\temp\certutil-origional.txt
+certutil.exe -encode C:\temp\certutil-original.txt C:\temp\certutil-encoded.txt
+del C:\temp\certutil-origional.txt
+certutil.exe -decode C:\temp\certutil-encoded.txt C:\temp\certutil-decoded.txt
+type C:\temp\certutil-decoded.txt
+```
+<br>
+
+**Binary:** certutil.exe <br>
+
+**MITRE ATT&CK ID and Technique Name:** T1105 Ingress Tool Transfer, T1036.005 Masquerading: Match Legitimate Name or Location
+
+**Photo Evidence:** 
+<img width="970" height="373" alt="image" src="https://github.com/user-attachments/assets/70f7ea12-295b-4059-ac17-abc873ab1ded" />
+<br> 
+
+**Why this technique evades detection:**  
+
 
 
