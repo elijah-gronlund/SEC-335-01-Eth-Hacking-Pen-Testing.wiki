@@ -142,4 +142,11 @@ geolocation service and using it allows the threat actor to get a JSON block con
 ---
 
 
+1. Which binary revealed the most useful information for lateral movement? 
+- 
+2. Which binary's output would be most suspicious to a defender? 
+-
+3. Why might a threat actor use wmic.exe instead of PowerShell for system queries?
+- 
+
 
