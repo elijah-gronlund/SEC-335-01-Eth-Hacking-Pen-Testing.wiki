@@ -255,7 +255,7 @@ netsh interface portproxy show v4tov4
 <img width="1262" height="360" alt="image" src="https://github.com/user-attachments/assets/05f1ade4-3c78-4d18-b6b1-29281b4eff45" />
 <br> 
 
-**Why this technique evades detection:**
+**Why this technique evades detection:** Since this binary is able to redirect traffic. It allows you to direct tragic through a compromised system. Since it is a trusted windows utility ths traffic seems like legitimate administrative action. 
 
 
 
