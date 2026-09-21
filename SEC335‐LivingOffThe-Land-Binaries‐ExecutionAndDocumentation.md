@@ -235,13 +235,19 @@ type C:\temp\cmd-demo.txt
 **MITRE ATT&CK ID :** T1006
 
 **Photo Evidence:** 
+<img width="770" height="360" alt="image" src="https://github.com/user-attachments/assets/d22b4783-c8fc-464f-9d30-d7c1b9f1fbf4" />
 <br> 
 
-**Why this technique evades detection:**
+**Why this technique evades detection:** This is another program that evades detection because it again is a pre installed binary meaning threat actors can use it and get by detection due to it being approved by Microsoft and blending in with system traffic. 
 
 ---
+**command:** 
+```
+netsh interface portproxy add v4tov4 listenaddress=127.0.0.1 listenport=9999 connectaddress=127.0.0.1 connectport=80
+netsh interface portproxy show v4tov4
+```
 
-**Binary:** <br>
+**Binary:** netsh.exe <br>
 
 **MITRE ATT&CK ID and Technique Name:** 
 
