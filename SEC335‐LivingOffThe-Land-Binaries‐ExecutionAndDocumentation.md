@@ -274,3 +274,48 @@ netsh interface portproxy show v4tov4
 ---
 
 ### Part A Install and Configure Sysmon 
+```
+mkdir C:\Sysmon
+```
+Download and place `Sysmon64.exe` inside of `C:\Sysmon`. 
+
+Donwload the SwiftOnSecurity Sysmon configuration: 
+```
+powershell.exe -Command "Invoke-WebRequest -Uri 'https://raw.githubusercontent.com/SwiftOnSecurity/sysmon-config/master/sysmonconfig-export.xml' -OutFile 'C:\Sysmon\sysmonconfig-export.xml'"
+```
+
+then verify with the following command 
+```
+dir C:\Sysmon\sysmonconfig-export.xml
+```
+
+Next open and administrative command prompt 
+```
+cd C:\Sysmon
+Sysmon64.exe -accepteula -i C:\Sysmon\sysmonconfig-export.xml
+Sysmon64.exe -c
+```
+Verify the Sysmon event log exists: 
+```
+wevtutil el | findstr /i sysmon
+```
+Expected log to find: `Microsoft-Windows-Sysmon/Operational
+
+### Generate Sysmon process creation events 
+Once we have Sysmon installed we are going to run the following 
+```
+systeminfo
+whoami /all
+tasklist /v
+wmic path win32_logicaldisk get caption,filesystem,freespace,size,volumename
+powershell.exe -Command "Get-Date"
+```
+- Now we are going to view the event viewer
+```
+eventvwr.msc
+```
+
+eventvwr.msc
+Navigate to: Applications and Services Logs > Microsoft > Windows > Sysmon > Operational
+
+Filter Current Log for Event ID 1.
