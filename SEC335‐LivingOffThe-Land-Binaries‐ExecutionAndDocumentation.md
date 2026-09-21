@@ -224,13 +224,15 @@ type C:\temp\cmd-demo.txt
 <img width="886" height="151" alt="image" src="https://github.com/user-attachments/assets/cfd8404e-d8c3-493d-a4bd-7b5dddc1a609" />
 <br> 
 
-**Why this technique evades detection:**
+**Why this technique evades detection:** CMD is a function that is built in to windows command interpreter. This means that when you see a cmd.exe execute it does not raise any alarms of malicious intent since it is used by legitimate software and administrators. 
 
 ---
 
-**Binary:** <br>
+**Command:** `del C:\temp\cmd-demo.txt`
 
-**MITRE ATT&CK ID and Technique Name:** 
+**Binary:** vssadmin.exe <br>
+
+**MITRE ATT&CK ID :** T1006
 
 **Photo Evidence:** 
 <br> 
