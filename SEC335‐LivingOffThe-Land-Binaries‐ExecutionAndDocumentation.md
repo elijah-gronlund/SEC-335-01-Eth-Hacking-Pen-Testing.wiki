@@ -173,5 +173,80 @@ type C:\temp\certutil-decoded.txt
 
 **Why this technique evades detection:** Certutil is a legitimate Microsoft certificate utility and it can do a lot of different things from downloading files from a webserver to encoding and decoding files. Using a trusted binary allows for a threat actor to encode information and decode it without installing any programs 
 
+---
+**command:** 
+```
+powershell.exe -Command "Invoke-WebRequest -Uri 'https://www.example.com/' -OutFile 'C:\temp\powershell-demo.html'"
+dir C:\temp\powershell-demo.html
+```
+
+**Binary:** powershell.exe <br>
+
+**MITRE ATT&CK ID:** T1059.001 (related: T1105) 
+
+**Photo Evidence:**
+<img width="1200" height="312" alt="image" src="https://github.com/user-attachments/assets/265abdb0-3414-470e-892d-26274cad8f55" />
+ 
+<br> 
+
+**Why this technique evades detection:** This command uses PowerShell to retrieve files over HTTP without it requiring a separately downloaded program and since PowerShell is also a built in windows binary that is commonly used for real life administration. So malicious commands may blend in with the normal activity that windows has. 
+
+---
+**Command:** 
+```
+wmic process call create "cmd.exe /c echo Harmless WMIC LOLBin test > C:\temp\wmic-demo.txt"
+type C:\temp\wmic-demo.txt
+```
+
+**Binary:** wmic.exe <br>
+
+**MITRE ATT&CK ID:** T1047
+
+**Photo Evidence:** 
+<img width="1148" height="325" alt="image" src="https://github.com/user-attachments/assets/ec84d245-97f5-44a6-bd30-872a64433185" />
+<br> 
+
+**Why this technique evades detection:** Using WMI a threat actor can create executables with commands using built in windows management infrastructure. This is much easier for them rather then getting a whole separate execution program. 
+
+---
+
+**Command:** 
+```
+cmd.exe /c "echo Harmless CMD LOLBin test > C:\temp\cmd-demo.txt"
+type C:\temp\cmd-demo.txt
+```
+
+**Binary:** cmd.exe <br>
+
+**MITRE ATT&CK ID :**  T1059.003
+
+**Photo Evidence:** 
+<img width="886" height="151" alt="image" src="https://github.com/user-attachments/assets/cfd8404e-d8c3-493d-a4bd-7b5dddc1a609" />
+<br> 
+
+**Why this technique evades detection:**
+
+---
+
+**Binary:** <br>
+
+**MITRE ATT&CK ID and Technique Name:** 
+
+**Photo Evidence:** 
+<br> 
+
+**Why this technique evades detection:**
+
+---
+
+**Binary:** <br>
+
+**MITRE ATT&CK ID and Technique Name:** 
+
+**Photo Evidence:** 
+<br> 
+
+**Why this technique evades detection:**
+
 
 
