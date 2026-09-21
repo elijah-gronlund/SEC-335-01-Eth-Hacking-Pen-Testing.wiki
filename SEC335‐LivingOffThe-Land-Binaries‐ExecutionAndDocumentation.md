@@ -266,4 +266,11 @@ netsh interface portproxy show v4tov4
 2. How can regsvr32.exe execute code without writing files to disk?
 - This can be used to retrieve and execute remotely hosted scriplet content through a windows component. This script can be processed without being saved first as a typical exe would need to be. This can help to reduce a bunch of file base artifacts and reduce storage consumption. 
 3. Why is msbuild.exe dangerous in environments with .NET installed?
-- It is a dangerous thing to have with .net installed because it does not save any files it simply runs them from the cloud allowing you to run files without seeing a paper trail. It also is something that will execute based 
+- It is a dangerous thing to have with .net installed because it does not save any files it simply runs them from the cloud allowing you to run files without seeing a paper trail. It also has the ability to process project files containing executable build logic incline .net code. 
+
+---
+
+### Task LOLBin Detection and Threat Report 
+---
+
+### Part A Install and Configure Sysmon 
