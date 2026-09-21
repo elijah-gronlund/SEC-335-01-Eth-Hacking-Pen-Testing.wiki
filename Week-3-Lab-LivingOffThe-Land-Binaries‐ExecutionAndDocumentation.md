@@ -284,20 +284,4 @@ netsh interface portproxy show v4tov4
 
 
 ### Generate Sysmon process creation events 
-Once we have Sysmon installed we are going to run the following 
-```
-systeminfo
-whoami /all
-tasklist /v
-wmic path win32_logicaldisk get caption,filesystem,freespace,size,volumename
-powershell.exe -Command "Get-Date"
-```
-- Now we are going to view the event viewer
-```
-eventvwr.msc
-```
-
-eventvwr.msc
-Navigate to: Applications and Services Logs > Microsoft > Windows > Sysmon > Operational
-
-Filter Current Log for Event ID 1.
+Navigate to: Event Viewer > Applications and Services Logs > Microsoft > Windows > Sysmon > Operational
