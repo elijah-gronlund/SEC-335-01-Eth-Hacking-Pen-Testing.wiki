@@ -171,7 +171,7 @@ type C:\temp\certutil-decoded.txt
 <img width="970" height="373" alt="image" src="https://github.com/user-attachments/assets/70f7ea12-295b-4059-ac17-abc873ab1ded" />
 <br> 
 
-**Why this technique evades detection:**  
+**Why this technique evades detection:** Certutil is a legitimate Microsoft certificate utility and it can do a lot of different things from downloading files from a webserver to encoding and decoding files. Using a trusted binary allows for a threat actor to encode information and decode it without installing any programs 
 
 
 
