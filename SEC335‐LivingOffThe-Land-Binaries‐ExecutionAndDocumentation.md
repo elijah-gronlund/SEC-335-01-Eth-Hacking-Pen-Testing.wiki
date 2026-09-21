@@ -249,7 +249,7 @@ netsh interface portproxy show v4tov4
 
 **Binary:** netsh.exe <br>
 
-**MITRE ATT&CK ID and Technique Name:** 
+**MITRE ATT&CK ID:**  T1090 (related: T1112)
 
 **Photo Evidence:** 
 <br> 
