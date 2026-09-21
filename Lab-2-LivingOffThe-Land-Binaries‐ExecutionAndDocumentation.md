@@ -283,6 +283,7 @@ Donwload the SwiftOnSecurity Sysmon configuration:
 ```
 powershell.exe -Command "Invoke-WebRequest -Uri 'https://raw.githubusercontent.com/SwiftOnSecurity/sysmon-config/master/sysmonconfig-export.xml' -OutFile 'C:\Sysmon\sysmonconfig-export.xml'"
 ```
+<img width="1258" height="392" alt="image" src="https://github.com/user-attachments/assets/41eaee7c-ea6c-44fc-bf22-abcd1a717fbb" />
 
 then verify with the following command 
 ```
