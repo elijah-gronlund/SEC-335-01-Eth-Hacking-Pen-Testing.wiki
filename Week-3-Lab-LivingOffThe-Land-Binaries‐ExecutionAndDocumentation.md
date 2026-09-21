@@ -285,3 +285,15 @@ netsh interface portproxy show v4tov4
 
 ### Generate Sysmon process creation events 
 Navigate to: Event Viewer > Applications and Services Logs > Microsoft > Windows > Sysmon > Operational
+
+## `whoami`
+<img width="437" height="65" alt="image" src="https://github.com/user-attachments/assets/cdce14be-d64e-4720-ae55-9d1ad6678cf0" />
+
+
+<img width="762" height="687" alt="image" src="https://github.com/user-attachments/assets/a70fe22b-491a-44cc-a477-ce68de749fcb" />
+
+## `ipconfig`
+<img width="812" height="577" alt="image" src="https://github.com/user-attachments/assets/2c7af22d-4977-4864-8ab8-f32bab2447c3" />
+
+<img width="772" height="742" alt="image" src="https://github.com/user-attachments/assets/7c95c475-89a3-4177-b02e-42dd8b3bf877" />
+
