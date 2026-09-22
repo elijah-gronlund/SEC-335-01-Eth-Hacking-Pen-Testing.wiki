@@ -282,7 +282,7 @@ netsh interface portproxy show v4tov4
 **Photo:**
 <img width="1257" height="907" alt="image" src="https://github.com/user-attachments/assets/31dcbec1-8ab5-4f45-b672-f8a582ce9a13" />
 
-
+---
 ### Generate Sysmon process creation events 
 Navigate to: Event Viewer > Applications and Services Logs > Microsoft > Windows > Sysmon > Operational
 
@@ -292,8 +292,19 @@ Navigate to: Event Viewer > Applications and Services Logs > Microsoft > Windows
 
 <img width="762" height="687" alt="image" src="https://github.com/user-attachments/assets/a70fe22b-491a-44cc-a477-ce68de749fcb" />
 
+---
 ## `ipconfig`
 <img width="812" height="577" alt="image" src="https://github.com/user-attachments/assets/2c7af22d-4977-4864-8ab8-f32bab2447c3" />
 
 <img width="772" height="742" alt="image" src="https://github.com/user-attachments/assets/7c95c475-89a3-4177-b02e-42dd8b3bf877" />
 
+---
+## `tasklist`
+
+<img width="772" height="716" alt="image" src="https://github.com/user-attachments/assets/0fbffeef-519a-4a96-a631-f0127316e260" />
+
+<img width="787" height="527" alt="image" src="https://github.com/user-attachments/assets/723d6af7-7aac-4a6b-86c7-118edd6bf767" />
+
+---
+
+## ` 
