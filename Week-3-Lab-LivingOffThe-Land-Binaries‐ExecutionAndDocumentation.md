@@ -307,4 +307,15 @@ Navigate to: Event Viewer > Applications and Services Logs > Microsoft > Windows
 
 ---
 
-## ` 
+## `net user`
+
+<img width="760" height="727" alt="image" src="https://github.com/user-attachments/assets/578fac95-b16d-465b-8192-3468da4e16b1" />
+
+<img width="795" height="230" alt="image" src="https://github.com/user-attachments/assets/f50b1fb7-4256-42ec-b329-04247d97a9bd" />
+
+---
+
+## ` certutil
+
+
+
