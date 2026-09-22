@@ -56,3 +56,7 @@ systeminfo > C:\temp\12_system_info.txt
 
 ```
 - Script from Jack Brooks 
+
+After creating script in `C:\temp` and executing it here is what we are left with 
+<img width="982" height="551" alt="image" src="https://github.com/user-attachments/assets/47bb3bb7-e2f1-4daa-93a9-8743ec51ed7c" />
+
