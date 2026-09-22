@@ -55,3 +55,4 @@ net session > C:\temp\11_smb_sessions.txt
 systeminfo > C:\temp\12_system_info.txt
 
 ```
+- Script from Jack Brooks 
