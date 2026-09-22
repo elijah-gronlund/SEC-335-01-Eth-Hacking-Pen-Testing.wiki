@@ -321,3 +321,12 @@ Navigate to: Event Viewer > Applications and Services Logs > Microsoft > Windows
 
 <img width="882" height="127" alt="image" src="https://github.com/user-attachments/assets/68461afd-82c1-4220-9232-bce1c2f06649" />
 
+---
+### Questions 
+
+1. Which LOLBin would be hardest to detect with standard logging?
+- I believe that wmic.exe this is because it is a LOLBin that is used for a ton of different normal reasons which would allow malicious programs that are used with it to really go unnoticed and it makes it much harder to know if its being used improperly. Plus it logs any new processes as being started and launched by WmiPorvSE which is also used as a tool by many different system processes to complete tasks.
+2. What is the trade-off between blocking LOLBin execution and breaking legitimate system functionality?
+3. How would you prioritize which LOLBins to monitor first?
+
+
