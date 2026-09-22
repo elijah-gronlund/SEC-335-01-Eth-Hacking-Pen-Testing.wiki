@@ -327,6 +327,8 @@ Navigate to: Event Viewer > Applications and Services Logs > Microsoft > Windows
 1. Which LOLBin would be hardest to detect with standard logging?
 - I believe that wmic.exe this is because it is a LOLBin that is used for a ton of different normal reasons which would allow malicious programs that are used with it to really go unnoticed and it makes it much harder to know if its being used improperly. Plus it logs any new processes as being started and launched by WmiPorvSE which is also used as a tool by many different system processes to complete tasks.
 2. What is the trade-off between blocking LOLBin execution and breaking legitimate system functionality?
+- This is the question really, if you block LOLBins in order to keep your system safe from hackers you are also saldy blocking administrators from using a ton of the tools they need. Diagnostic scripts and software updates that all use these binaries very heavily. This is a very drastic thing to do because of how much it harms your system. So I believe that overall it is not worth it to block all of them completely.
 3. How would you prioritize which LOLBins to monitor first?
+- I would prioritize any binary that is not commonly run or has no real purpose of being run. Or reason to be running on a daily basis and is only used in particular cases. Have these monitored and blocked and then have the simple normal binaries that are used again less frequently to be monitored and if they are used in a weird way flag it so that an admin may inspect it to ensure there is no malicious activity. 
 
 
