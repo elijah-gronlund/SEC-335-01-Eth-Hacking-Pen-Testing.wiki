@@ -37,4 +37,21 @@
 11 | `net session` | SMB sessions
 12 | `systeminfo` | System information
 
+---
 
+Redirection Script for 
+```
+whoami /all > C:\temp\01_groups_and_privileges.txt
+tasklist /v > C:\temp\02_running_processes.txt
+netstat -ano > C:\temp\03_net_connections.txt
+sc query > C:\temp\04_running_services.txt
+net user > C:\temp\05_local_users.txt
+net localgroup > C:\temp\06_local_groups.txt
+net localgroup Administrators > C:\temp\07_admins.txt
+ipconfig /all > C:\temp\08_net_configurations.txt
+netsh advfirewall firewall show rule name=all > C:\temp\09_firewall_policies.txt
+arp -a > C:\temp\10_arp_table.txt
+net session > C:\temp\11_smb_sessions.txt
+systeminfo > C:\temp\12_system_info.txt
+
+```
