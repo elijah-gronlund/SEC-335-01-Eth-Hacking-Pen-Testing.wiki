@@ -62,8 +62,16 @@ After creating script in `C:\temp` and executing it here is what we are left wit
 
 ---
 ### Command 1 Users Groups Privileges 
-whoami /all > C:\temp\01_groups_and_privileges.txt
-tasklist /v > C:\temp\02_running_processes.txt
+`whoami /all > C:\temp\01_groups_and_privileges.txt`
+<img width="1085" height="598" alt="image" src="https://github.com/user-attachments/assets/e0b6ccde-0dfe-4fc2-a4b6-132a4a2b7529" />
+
+<img width="763" height="237" alt="image" src="https://github.com/user-attachments/assets/f3ffcf76-b60b-46be-9c4a-4d4ac3ac23d1" />
+
+---
+### Command 2 Running processes 
+`tasklist /v > C:\temp\02_running_processes.txt`
+
+
 netstat -ano > C:\temp\03_net_connections.txt
 sc query > C:\temp\04_running_services.txt
 net user > C:\temp\05_local_users.txt
