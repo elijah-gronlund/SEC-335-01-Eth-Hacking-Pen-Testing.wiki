@@ -316,6 +316,8 @@ Navigate to: Event Viewer > Applications and Services Logs > Microsoft > Windows
 ---
 
 ## ` certutil
+<img width="765" height="727" alt="image" src="https://github.com/user-attachments/assets/f35a5a4f-862b-4254-a901-84b080792155" />
 
 
+<img width="882" height="127" alt="image" src="https://github.com/user-attachments/assets/68461afd-82c1-4220-9232-bce1c2f06649" />
 
