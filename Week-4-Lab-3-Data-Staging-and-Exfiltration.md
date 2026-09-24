@@ -175,7 +175,7 @@ Command 12 Systeminformation
 PreReq: Run `mkdir c:\temp\archives`
 ---
 ### 7-zip 
-- Command `& "C:\Program Files\7-zip\7z.exe" a -tzip C:\temp\archives\enum_out_7z.zip C:\temp\*.txt`
+- Command `& "C:\Tools\7zip\x64\7za.exe" a -tzip C:\temp\archives\enum_out_7z.zip C:\temp\*.txt`
 
 <img width="734" height="213" alt="{1374E857-805B-4957-A102-42589C7A767E}" src="https://github.com/user-attachments/assets/bf6d5fc7-7fd2-46cc-8b49-00c9fde8ab96" />
 ---
