@@ -168,3 +168,8 @@ Command 12 Systeminformation
 - Command: `where.exe notepad` <br>
 - Description: This is a simple but powerful LOLBins it looks for all text files that are currently on a system <br> 
 - Attackers use: an attacker could use this in order to search for senative information such as passwords configs or keys <br>
+
+---
+### Compressing and archiving 
+---
+PreReq: Run `mkdir c:\temp\archives`
