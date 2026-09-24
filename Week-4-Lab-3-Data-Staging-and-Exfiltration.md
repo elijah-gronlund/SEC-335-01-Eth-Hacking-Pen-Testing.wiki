@@ -174,4 +174,10 @@ Command 12 Systeminformation
 ---
 PreReq: Run `mkdir c:\temp\archives`
 ---
+### 7-zip 
+- Command `& "C:\Tools\7zip\x64\7za.exe" a C:\temp\enum_stage1.7z C:\temp\*.txt`
+
+<img width="642" height="244" alt="{6AD00419-D351-4646-A2F3-1669FDF75FDF}" src="https://github.com/user-attachments/assets/d210d259-4172-409a-b825-b1223af85ef1" />
+
+
 
