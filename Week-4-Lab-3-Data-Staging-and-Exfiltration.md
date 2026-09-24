@@ -137,4 +137,34 @@ Command 12 Systeminformation
 <img width="770" height="649" alt="{0F40E47A-C846-4277-AF31-F68952BAEC41}" src="https://github.com/user-attachments/assets/86e4095f-a3b0-41eb-b4e8-b9af7086c6a5" />
 
 ---
+## Additional LOLBins 
+1. LOLBins: nslookup.exe <br>
 
+- Command: `nslookup websiite.com` <br>
+- Description: This is a LOLBin that allows the threat actor find out DNS resolution information reveling DNS server that is being used <br> 
+- Attackers use This can be sued by an attacker in order to find out the internal DNS server that is currently being used by there target <br>
+
+2. LOLBins: schtasks <br>
+
+- Command: `schtasks /query /fo LIST /v` <br>
+- Description: This command gives full details on all scheduled tasks including there name who is running them and what permissions it is being triggered at as well as data and time and action. <br> 
+- Attackers use: Scheduled tasks can be used for a multitude of things and they are often ran with elevated privileges in order to fulfil there tasks. The use of this LOLBins is that and attacker is able to look for a task that they can exploit in order for them to hijack it and then use it for privilege escalation or a persistence that can blend in with normal windows activity. <br>
+
+
+3. LOLBins: cmdkey <br>
+
+- Command: `cmdkey /list > C:\temp\13_cmdkey_credentials.txt 2>&1` <br>
+- Description: This is a command that allows the attacker to pull stored windows credentials such as accounts and saved network information and passwords stored in windows credential manager <br> 
+- Attackers use: <br>
+
+4. LOLBins: <br>
+
+- Command: <br>
+- Description: <br> 
+- Attackers use: <br>
+
+5. LOLBins: <br>
+
+- Command: <br>
+- DescriptionL: <br> 
+- Attackers use: <br>
