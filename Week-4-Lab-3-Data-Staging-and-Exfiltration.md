@@ -58,11 +58,13 @@ systeminfo > C:\temp\12_system_info.txt
 - Script from Jack Brooks 
 
 After creating script in `C:\temp` and executing it here is what we are left with 
+
 <img width="982" height="551" alt="image" src="https://github.com/user-attachments/assets/47bb3bb7-e2f1-4daa-93a9-8743ec51ed7c" />
 
 ---
 ### Command 1 Users Groups Privileges 
 `whoami /all > C:\temp\01_groups_and_privileges.txt`
+
 <img width="1085" height="598" alt="image" src="https://github.com/user-attachments/assets/e0b6ccde-0dfe-4fc2-a4b6-132a4a2b7529" />
 
 <img width="763" height="237" alt="image" src="https://github.com/user-attachments/assets/f3ffcf76-b60b-46be-9c4a-4d4ac3ac23d1" />
@@ -71,14 +73,56 @@ After creating script in `C:\temp` and executing it here is what we are left wit
 ### Command 2 Running processes 
 `tasklist /v > C:\temp\02_running_processes.txt`
 
+<img width="1097" height="813" alt="image" src="https://github.com/user-attachments/assets/ad43875e-7721-4db6-9246-f900d4f9a500" />
 
-netstat -ano > C:\temp\03_net_connections.txt
-sc query > C:\temp\04_running_services.txt
-net user > C:\temp\05_local_users.txt
-net localgroup > C:\temp\06_local_groups.txt
-net localgroup Administrators > C:\temp\07_admins.txt
-ipconfig /all > C:\temp\08_net_configurations.txt
-netsh advfirewall firewall show rule name=all > C:\temp\09_firewall_policies.txt
-arp -a > C:\temp\10_arp_table.txt
-net session > C:\temp\11_smb_sessions.txt
-systeminfo > C:\temp\12_system_info.txt
+---
+### Command 3 Net Connections 
+`netstat -ano > C:\temp\03_net_connections.txt`
+
+<img width="835" height="802" alt="image" src="https://github.com/user-attachments/assets/e7dc8771-6434-4efd-935e-bf2ab602c8fa" />
+
+---
+### Command 4 Running Services 
+`sc.exe query > C:\temp\04_running_services.txt`
+
+<img width="832" height="787" alt="image" src="https://github.com/user-attachments/assets/2ea5427e-27d3-49b8-98c0-b2331d95b5d0" />
+
+---
+### Command 5 All Local User Accounts 
+`net user > C:\temp\05_local_users.txt`
+
+<img width="838" height="247" alt="image" src="https://github.com/user-attachments/assets/8676555b-21af-4e79-b138-58465410edde" />
+
+---
+### Command 6 All Local Groups 
+`net localgroup > C:\temp\06_local_groups.txt`
+
+<img width="827" height="612" alt="image" src="https://github.com/user-attachments/assets/c8b9296e-aded-4861-a56d-0c06f78bf10d" />
+
+---
+### Command 7 Administrators Group 
+`net localgroup Administrators > C:\temp\07_admins.txt`
+
+<img width="963" height="291" alt="image" src="https://github.com/user-attachments/assets/54c99807-c87a-44ae-9287-7c57b610f595" />
+
+---
+### Command 8 Network Configuration (IP, Gateway, DNS) 
+`ipconfig /all > C:\temp\08_net_configurations.txt`
+
+---
+### Command 9 Firewall Policies 
+`netsh advfirewall firewall show rule name=all > C:\temp\09_firewall_policies.txt`
+
+---
+### Command 10 ARP Table 
+`arp -a > C:\temp\10_arp_table.txt`
+
+---
+Command 11 SMB Sessions 
+`net session > C:\temp\11_smb_sessions.txt`
+
+---
+Command 12 Systeminformation 
+`systeminfo > C:\temp\12_system_info.txt`
+
+
