@@ -109,20 +109,31 @@ After creating script in `C:\temp` and executing it here is what we are left wit
 ### Command 8 Network Configuration (IP, Gateway, DNS) 
 `ipconfig /all > C:\temp\08_net_configurations.txt`
 
+<img width="735" height="548" alt="{5BE26A6A-71FB-413D-A8CD-9FB1ED9EFCB3}" src="https://github.com/user-attachments/assets/fc2bb5d7-30e4-4b4f-9257-c865999a1dc8" />
+
 ---
 ### Command 9 Firewall Policies 
 `netsh advfirewall firewall show rule name=all > C:\temp\09_firewall_policies.txt`
+
+<img width="660" height="626" alt="{A9A71F8D-B159-41D6-8343-C06C2E0908B0}" src="https://github.com/user-attachments/assets/41200059-9cfa-4a1a-9f53-7d24abc20492" />
+
 
 ---
 ### Command 10 ARP Table 
 `arp -a > C:\temp\10_arp_table.txt`
 
+<img width="488" height="579" alt="{360F2D38-ACA0-467B-9A87-320E5ADF5E79}" src="https://github.com/user-attachments/assets/979a18e6-0b48-45f3-81ee-db6c6fac1017" />
+
 ---
 Command 11 SMB Sessions 
 `net session > C:\temp\11_smb_sessions.txt`
 
+<img width="303" height="129" alt="{0FA43CC2-E4C1-49D7-A0A0-E3DF5D17C465}" src="https://github.com/user-attachments/assets/d36ab070-5668-4b62-900d-26d51040c6fb" />
+
 ---
 Command 12 Systeminformation 
 `systeminfo > C:\temp\12_system_info.txt`
+
+<img width="770" height="649" alt="{0F40E47A-C846-4277-AF31-F68952BAEC41}" src="https://github.com/user-attachments/assets/86e4095f-a3b0-41eb-b4e8-b9af7086c6a5" />
 
 
