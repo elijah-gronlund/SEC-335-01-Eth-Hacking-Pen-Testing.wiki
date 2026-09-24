@@ -155,16 +155,16 @@ Command 12 Systeminformation
 
 - Command: `cmdkey /list > C:\temp\13_cmdkey_credentials.txt 2>&1` <br>
 - Description: This is a command that allows the attacker to pull stored windows credentials such as accounts and saved network information and passwords stored in windows credential manager <br> 
-- Attackers use: <br>
+- Attackers use: This allows the attacker to find out cached credentials as well as machines or servers that they can then use in order to escalate there privilege or move laterally across the network without causing any alerts<br>
 
-4. LOLBins: <br>
+4. LOLBins: net.exe <br>
 
-- Command: <br>
-- Description: <br> 
-- Attackers use: <br>
+- Command: `net view /domain` <br>
+- Description: this command lists other computers in the domain and other shared resources that they can access on a specific hosts <br> 
+- Attackers use: This identifies machines that the attacker can try and attack or gain access to, It also gives them an idea of what SMB are on the machines in order for them to get potentially confidential information from <br>
 
-5. LOLBins: <br>
+5. LOLBins: where.exe <br>
 
-- Command: <br>
-- DescriptionL: <br> 
-- Attackers use: <br>
+- Command: `where.exe notepad` <br>
+- Description: This is a simple but powerful LOLBins it looks for all text files that are currently on a system <br> 
+- Attackers use: an attacker could use this in order to search for senative information such as passwords configs or keys <br>
