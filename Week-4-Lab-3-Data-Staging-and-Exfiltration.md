@@ -220,4 +220,10 @@ C:\temp\12_system_info.txt
 <img width="439" height="572" alt="{FE3F0382-5EA3-4536-B5A7-5545093FC80F}" src="https://github.com/user-attachments/assets/dadc73bb-0ad5-4222-84af-558324afbfa7" />
 <img width="513" height="551" alt="{6A06647D-41D8-4F89-B3B6-B3558AF4CF65}" src="https://github.com/user-attachments/assets/324b5bbc-320d-4da9-b3eb-5d9d2663e3db" />
 
+---
+### All Archives 
+<img width="677" height="211" alt="{8AE36DD1-A241-467E-8998-E8F64A4BF7CE}" src="https://github.com/user-attachments/assets/68d4b4fd-491c-4b0c-97d1-cf23d728e338" />
+
+
+
 
