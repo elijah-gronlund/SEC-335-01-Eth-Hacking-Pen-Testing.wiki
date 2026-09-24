@@ -182,13 +182,13 @@ PreReq: Run `mkdir c:\temp\archives`
 ### Tar 
 - Command `tar -czvf C:\temp\archives\enum_out.tar.gz -C C:\temp *.txt`
 
-<img width="662" height="487" alt="{E3597C1C-B0AA-494B-9D18-D2A15D68ECC4}" src="https://github.com/user-attachments/assets/1a9a790e-e7dd-4677-9062-048778ecfbf9" />
+<img width="682" height="305" alt="{965530B8-97C2-40FE-8A28-0EB4B4B729D1}" src="https://github.com/user-attachments/assets/47c26812-81d0-4c0e-b999-a8ae1e1bbb67" />
  
 ---
 ### Compress-Archive 
 - Command: `Compress-Archive -Path C:\temp\*.txt -DestinationPath C:\temp\archives\enum_out_pscompress.zip`
 
-<img width="670" height="71" alt="{6AB8AEB9-DF64-4377-88B9-4195BF241206}" src="https://github.com/user-attachments/assets/b2d2290c-32e6-4c3d-8be0-b05ce2740e3a" />
+<img width="738" height="50" alt="{E41245A2-507A-4B7E-AB0B-AAB3AC1762EA}" src="https://github.com/user-attachments/assets/21ac1706-6ca6-415d-921b-93c2ef64947a" />
 
 ---
 ### makecab 
@@ -214,10 +214,10 @@ C:\temp\10_arp_table.txt
 C:\temp\11_smb_sessions.txt
 C:\temp\12_system_info.txt
 ```
-Once this is made and saved 
+- Once this is made save it as `enum.dd`
+- Run `makecab /f C:\temp\enum.ddf
 ---
-<img width="423" height="111" alt="{8E3894C6-22E7-44C6-922B-D0C9F46FE443}" src="https://github.com/user-attachments/assets/a7004bb6-5604-4d5c-9bb4-0a8f4d745cae" />
-
-<img width="481" height="123" alt="{4441B595-C819-4CC3-8442-D45FE832A5FD}" src="https://github.com/user-attachments/assets/fec81c91-f798-48da-bfcb-5b30045a2ee3" />
+<img width="439" height="572" alt="{FE3F0382-5EA3-4536-B5A7-5545093FC80F}" src="https://github.com/user-attachments/assets/dadc73bb-0ad5-4222-84af-558324afbfa7" />
+<img width="513" height="551" alt="{6A06647D-41D8-4F89-B3B6-B3558AF4CF65}" src="https://github.com/user-attachments/assets/324b5bbc-320d-4da9-b3eb-5d9d2663e3db" />
 
 
