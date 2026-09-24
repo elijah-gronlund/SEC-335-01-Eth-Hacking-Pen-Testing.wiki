@@ -175,10 +175,9 @@ Command 12 Systeminformation
 PreReq: Run `mkdir c:\temp\archives`
 ---
 ### 7-zip 
-- Command `& "C:\Tools\7zip\x64\7za.exe" a C:\temp\enum_stage1.7z C:\temp\*.txt`
+- Command `& "C:\Program Files\7-zip\7z.exe" a -tzip C:\temp\archives\enum_out_7z.zip C:\temp\*.txt`
 
-<img width="642" height="244" alt="{6AD00419-D351-4646-A2F3-1669FDF75FDF}" src="https://github.com/user-attachments/assets/d210d259-4172-409a-b825-b1223af85ef1" />
-
+<img width="734" height="213" alt="{1374E857-805B-4957-A102-42589C7A767E}" src="https://github.com/user-attachments/assets/bf6d5fc7-7fd2-46cc-8b49-00c9fde8ab96" />
 ---
 ### Tar 
 - Command `tar -czvf C:\temp\archives\enum_out.tar.gz -C C:\temp *.txt`
@@ -193,4 +192,32 @@ PreReq: Run `mkdir c:\temp\archives`
 
 ---
 ### makecab 
+- Create a .ddf file to compress all the files together instead of doing each one individually:
+```
+; enum.ddf
+.OPTION EXPLICIT
+.Set CabinetNameTemplate=enum_output.cab
+.Set DiskDirectoryTemplate=C:\temp\archives
+.Set CompressionType=MSZIP
+.Set Cabinet=on
+.Set MaxDiskSize=0
+C:\temp\01_groups_and_privileges.txt
+C:\temp\02_running_processes.txt
+C:\temp\03_net_connections.txt
+C:\temp\04_running_services.txt
+C:\temp\05_local_users.txt
+C:\temp\06_local_groups.txt
+C:\temp\07_admins.txt
+C:\temp\08_net_configurations.txt
+C:\temp\09_firewall_policies.txt
+C:\temp\10_arp_table.txt
+C:\temp\11_smb_sessions.txt
+C:\temp\12_system_info.txt
+```
+Once this is made and saved 
+---
+<img width="423" height="111" alt="{8E3894C6-22E7-44C6-922B-D0C9F46FE443}" src="https://github.com/user-attachments/assets/a7004bb6-5604-4d5c-9bb4-0a8f4d745cae" />
+
+<img width="481" height="123" alt="{4441B595-C819-4CC3-8442-D45FE832A5FD}" src="https://github.com/user-attachments/assets/fec81c91-f798-48da-bfcb-5b30045a2ee3" />
+
 
