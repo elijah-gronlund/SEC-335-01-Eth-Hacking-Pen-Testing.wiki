@@ -190,3 +190,7 @@ PreReq: Run `mkdir c:\temp\archives`
 - Command: `Compress-Archive -Path C:\temp\*.txt -DestinationPath C:\temp\archives\enum_out_pscompress.zip`
 
 <img width="670" height="71" alt="{6AB8AEB9-DF64-4377-88B9-4195BF241206}" src="https://github.com/user-attachments/assets/b2d2290c-32e6-4c3d-8be0-b05ce2740e3a" />
+
+---
+### makecab 
+
