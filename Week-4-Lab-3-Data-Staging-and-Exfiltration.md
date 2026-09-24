@@ -179,5 +179,14 @@ PreReq: Run `mkdir c:\temp\archives`
 
 <img width="642" height="244" alt="{6AD00419-D351-4646-A2F3-1669FDF75FDF}" src="https://github.com/user-attachments/assets/d210d259-4172-409a-b825-b1223af85ef1" />
 
+---
+### Tar 
+- Command `tar -czvf C:\temp\archives\enum_out.tar.gz -C C:\temp *.txt`
 
+<img width="662" height="487" alt="{E3597C1C-B0AA-494B-9D18-D2A15D68ECC4}" src="https://github.com/user-attachments/assets/1a9a790e-e7dd-4677-9062-048778ecfbf9" />
+ 
+---
+### Compress-Archive 
+- Command: `Compress-Archive -Path C:\temp\*.txt -DestinationPath C:\temp\archives\enum_out_pscompress.zip`
 
+<img width="670" height="71" alt="{6AB8AEB9-DF64-4377-88B9-4195BF241206}" src="https://github.com/user-attachments/assets/b2d2290c-32e6-4c3d-8be0-b05ce2740e3a" />
