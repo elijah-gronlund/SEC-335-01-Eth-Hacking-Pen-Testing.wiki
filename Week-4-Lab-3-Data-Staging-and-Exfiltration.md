@@ -44,7 +44,7 @@ Redirection Script for
 whoami /all > C:\temp\01_groups_and_privileges.txt
 tasklist /v > C:\temp\02_running_processes.txt
 netstat -ano > C:\temp\03_net_connections.txt
-sc query > C:\temp\04_running_services.txt
+sc.exe query > C:\temp\04_running_services.txt
 net user > C:\temp\05_local_users.txt
 net localgroup > C:\temp\06_local_groups.txt
 net localgroup Administrators > C:\temp\07_admins.txt
@@ -136,4 +136,5 @@ Command 12 Systeminformation
 
 <img width="770" height="649" alt="{0F40E47A-C846-4277-AF31-F68952BAEC41}" src="https://github.com/user-attachments/assets/86e4095f-a3b0-41eb-b4e8-b9af7086c6a5" />
 
+---
 
