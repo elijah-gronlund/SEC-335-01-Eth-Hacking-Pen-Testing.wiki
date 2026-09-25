@@ -300,7 +300,7 @@ mkdir -p ~/Desktop/tar_output ~/Desktop/7z_output ~/Desktop/pscompress_output ~/
 ```
 cd ~/Desktop
 unzip enum_out_7z.zip -d ~/Desktop/7z_output/
-unzip enum_output_pscompress.zip -d ~/Desktop/pscompress_output/
+unzip enum_out_pscompress.zip -d ~/Desktop/pscompress_output/
 cabextract enum_output.cab -d ~/Desktop/cab_output/
 tar -xzvf enum_out.tar.gz -C ~/Desktop/tar_output/
 ```
