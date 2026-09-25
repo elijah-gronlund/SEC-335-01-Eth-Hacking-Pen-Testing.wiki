@@ -313,4 +313,13 @@ tar -xzvf enum_out.tar.gz -C ~/Desktop/tar_output/
 
 ### video showing decompression and intact files: 
 
-https://drive.google.com/file/d/1orW5cH5hrM0taaKWdVsNSAZqozPfUig_/view?usp=drive_link
+[LINK](https://drive.google.com/file/d/1orW5cH5hrM0taaKWdVsNSAZqozPfUig_/view?usp=drive_link)
+
+---
+### Questions 
+
+1. Which archive format produced the smallest file?
+- 7z then cab tar and last regular zip 
+Which compression tool was easiest to use?
+Makecab was the hardest I think the easiest was regular 7zip
+
