@@ -282,3 +282,5 @@ ls -la ~/Desktop/
 Screenshot of extracted archives: 
 
 <img width="766" height="212" alt="image" src="https://github.com/user-attachments/assets/b6e1fc31-e533-46b3-9147-12d8b3ffbe94" />
+---
+### Task 3 
