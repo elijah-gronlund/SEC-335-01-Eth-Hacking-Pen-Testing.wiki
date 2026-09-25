@@ -224,6 +224,14 @@ C:\temp\12_system_info.txt
 ### All Archives 
 <img width="677" height="211" alt="{8AE36DD1-A241-467E-8998-E8F64A4BF7CE}" src="https://github.com/user-attachments/assets/68d4b4fd-491c-4b0c-97d1-cf23d728e338" />
 
+---
+### Task 2 Exfiltration Via C2 Channel 
+---
+### Reverse Shell Setup 
+---
+
+1. Create a meterpreter payload for windows VM
+
 
 
 
