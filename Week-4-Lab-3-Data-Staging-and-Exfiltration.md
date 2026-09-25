@@ -9,7 +9,7 @@
 - Document each technique with screenshots and explain its value to an attacker
 
 ---
-### Prerequisites 
+## Prerequisites 
 
 1. Download the command-line version of 7-Zip to your Windows VM
 2. Use the native Windows version of the tar command 
@@ -19,7 +19,7 @@
 
 ---
 
-### Task 1 
+## Task 1 
 
 
 |#|Command|Description|
@@ -225,7 +225,7 @@ C:\temp\12_system_info.txt
 <img width="677" height="211" alt="{8AE36DD1-A241-467E-8998-E8F64A4BF7CE}" src="https://github.com/user-attachments/assets/68d4b4fd-491c-4b0c-97d1-cf23d728e338" />
 
 ---
-### Task 2 Exfiltration Via C2 Channel 
+## Task 2 Exfiltration Via C2 Channel 
 ---
 ### Reverse Shell Setup 
 ---
