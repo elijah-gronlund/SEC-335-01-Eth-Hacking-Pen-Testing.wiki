@@ -283,4 +283,26 @@ Screenshot of extracted archives:
 
 <img width="766" height="212" alt="image" src="https://github.com/user-attachments/assets/b6e1fc31-e533-46b3-9147-12d8b3ffbe94" />
 ---
-# Task 3 
+# Task 3 Archive Decompression and Verification 
+---
+### Prerequisite Downloads:
+```
+sudo apt install p7zip-full -y
+sudo apt install cabextract -y
+```
+
+### Make destination folders: 
+```
+mkdir -p ~/Desktop/tar_output ~/Desktop/7z_output ~/Desktop/pscompress_output ~/Desktop/cab_output
+```
+
+### Decompress archives on Kali: 
+```
+cd ~/Desktop
+unzip enum_out_7z.zip -d ~/Desktop/7z_output/
+unzip enum_output_pscompress.zip -d ~/Desktop/pscompress_output/
+cabextract enum_output.cab -d ~/Desktop/cab_output/
+tar -xzvf enum_out.tar.gz -C ~/Desktop/tar_output/
+```
+
+### video showing decompression and intact files: 
