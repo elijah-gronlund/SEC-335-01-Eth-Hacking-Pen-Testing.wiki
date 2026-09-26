@@ -313,7 +313,7 @@ tar -xzvf enum_out.tar.gz -C ~/Desktop/tar_output/
 
 ### video showing decompression and intact files: 
 
-# [LINK](https://drive.google.com/file/d/1orW5cH5hrM0taaKWdVsNSAZqozPfUig_/view?usp=drive_link)
+# [Video](https://drive.google.com/file/d/1orW5cH5hrM0taaKWdVsNSAZqozPfUig_/view?usp=drive_link)
 
 ---
 ### Questions 
