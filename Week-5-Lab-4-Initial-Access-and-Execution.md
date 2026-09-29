@@ -13,4 +13,5 @@ Our goal is to create a malicious macro in Microsoft word that is able to downlo
 ---
 ### Creating the Macro 
 
-
+1. Open Microsoft Word, -> View -> View Macros 
+2. Enter `AutoOpen` as the macro name then create it. 
