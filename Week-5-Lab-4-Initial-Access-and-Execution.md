@@ -122,4 +122,12 @@ AutoOpen is a reserved macro from Word that invokes as soon as the document is o
 
 # Task 2: Backdoor an Executable
 ---
+- Add a backdoor to a legitimate Windows program that you would use on the daily. Showing how supply chain attacks and trojanized software can be used to maintain access.
 
+---
+
+## Download PuTTy on Windows 
+---
+### Official site:
+https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
+- Save it to Desktop 
