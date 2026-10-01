@@ -99,4 +99,15 @@ Once this is set up run our macro again and check back While the python and Mete
 
 # [MeterPreter Establishment](https://drive.google.com/file/d/1ADYsPWLcHIKPyxEufpFOY6-JITFtvloM/view?usp=drive_link)
 
+---
+### How this macro achieves code execution 
 
+AutoOpen is a reserved macro from Word that invokes as soon as the document is opened. When it is opened the macros are all enabled. Once this is triggered then the macro uses `MSCML2.XMLHTTP` in order to issue an HTTP GET request that will then go to the attackers server in order to pull down the payload as raw bytes. This is because HTTP responses come in the text format. Then the macro switches to an `ADODB.Stream` in binary. It will then make sure it lands to the disk and proceeding which makes this attack more reliable as it ensures the binary is saved. Then it will execute `WScript.Shell` in order to spawn `cmd/c` which will run the dropped executable. The `0` parameter hides the window so no console is shown popping up and the `false` means it doesn't wait for completion. Then the document returns to normal while the payload is running in the background. 
+
+
+|Macro execution | Phishing: Spearphishing Attachment | T1566.001|
+|-- | -- | --|
+|Payload download | Ingress Tool Transfer | T1105|
+|Execution via Office macro | User Execution: Malicious File | T1204.002|
+|WScript.Shell execution | Command and Scripting Interpreter | T1059|
+|Writing to Documents folder | Hide Artifacts | T1564|
