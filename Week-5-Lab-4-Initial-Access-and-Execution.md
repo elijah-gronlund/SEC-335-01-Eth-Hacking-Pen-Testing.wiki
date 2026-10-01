@@ -111,3 +111,15 @@ AutoOpen is a reserved macro from Word that invokes as soon as the document is o
 |Execution via Office macro | User Execution: Malicious File | T1204.002|
 |WScript.Shell execution | Command and Scripting Interpreter | T1059|
 |Writing to Documents folder | Hide Artifacts | T1564|
+
+### Why is the "AutoOpen" macro name significant? 
+- This is because `AutoOpen` is reserved VBA macro name that Microsoft Word recognized and executes automatically when document is opened. 
+
+### What defensive measures can organizations implement to block macro-based attacks? 
+- Disable macros by default via Group Policy - Microsoft provides GPO settings to block all macros, allow only digitally signed macros or disable the macros without any notification. 
+- Attack surface Reduction or ASR rules - Windows Defender ASR has specific rules that block Office applications from creating any child processes associated with them, any executables, and or injection.
+- Application Whitelisting - Tools like Windows Defender Application Control (WDAC) or AppLocker can prevent `launcher.exe` from running from the Documents folder since that's not a standard executable location. 
+
+# Task 2: Backdoor an Executable
+---
+
