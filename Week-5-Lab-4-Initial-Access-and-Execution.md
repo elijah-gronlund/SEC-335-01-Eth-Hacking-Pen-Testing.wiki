@@ -199,3 +199,8 @@ I had and issue with this video submission as I had a network issue I have to tr
 Still auto closes on me even after rolling back 
 
 ---
+### How this technique achieves persistence and evasion 
+
+Why is it difficult for antivirus software to detect backdoored executables? 
+How could an attacker distribute a backdoored executable at scale?
+What is the risk of using unsigned or unverified software from third-party sources?
