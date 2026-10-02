@@ -193,3 +193,9 @@ Verify that:
 ---
 ## Notes 
 I had and issue with this video submission as I had a network issue I have to troubleshoot but I was unable too as nothing seemed to work. I also tried to role my box back because Putty kept closing without any prompting or explanation. This however was still an issue even after I rolled the VM back. 
+
+[Fixed Network Issue](https://drive.google.com/file/d/1Vs3uV3CmjqJLqCil_hSPrqPW9WyFKctJ/view?usp=drive_link)
+
+Still auto closes on me even after rolling back 
+
+---
