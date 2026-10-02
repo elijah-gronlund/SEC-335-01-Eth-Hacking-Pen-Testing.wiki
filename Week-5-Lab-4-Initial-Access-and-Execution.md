@@ -189,7 +189,7 @@ Verify that:
 - PuTTy works 
 - Meterpreter session established 
 
-## VIDEO DEMO: Backdoor execution](https://drive.google.com/file/d/1rOhEBWlU3EW8Kv8nNpOzkfYaAoHRv7jN/view?usp=drive_link)
+## [VIDEO DEMO: Backdoor execution](https://drive.google.com/file/d/1rOhEBWlU3EW8Kv8nNpOzkfYaAoHRv7jN/view?usp=drive_link)
 ---
 ## Notes 
 I had and issue with this video submission as I had a network issue I have to troubleshoot but I was unable too as nothing seemed to work. I also tried to role my box back because Putty kept closing without any prompting or explanation. This however was still an issue even after I rolled the VM back. 
