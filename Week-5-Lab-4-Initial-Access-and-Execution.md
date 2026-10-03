@@ -199,8 +199,19 @@ I had and issue with this video submission as I had a network issue I have to tr
 Still auto closes on me even after rolling back 
 
 ---
-### How this technique achieves persistence and evasion 
 
-Why is it difficult for antivirus software to detect backdoored executables? 
-How could an attacker distribute a backdoored executable at scale?
-What is the risk of using unsigned or unverified software from third-party sources?
+
+|Step | Technique | ID|
+|-- | -- | --|
+|Trojanized legitimate software | Compromise Software Supply Chain | T1195.002|
+|Binary padding/injection | Obfuscated Files: Binary Padding | T1027.001|
+|Backdoor via legitimate software | Compromise Host Software Binary | T1554|
+|Reverse shell callback | Non-Standard Port | T1571|
+
+
+### How this technique achieves persistence and evasion 
+- 
+
+### Why is it difficult for antivirus software to detect backdoored executables? 
+### How could an attacker distribute a backdoored executable at scale?
+### What is the risk of using unsigned or unverified software from third-party sources?
