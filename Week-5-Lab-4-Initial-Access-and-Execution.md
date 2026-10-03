@@ -216,5 +216,5 @@ Still auto closes on me even after rolling back
 - Signature based sees that these are so similar to legitimate binary's that the anti virus software fails to detect them because it recognizes them as legitimate binary's 
 - For heuristic detection it gets confused due to the functionality of the binary and how legitimate it looks. 
 ### How could an attacker distribute a backdoored executable at scale?
-
+- 
 ### What is the risk of using unsigned or unverified software from third-party sources?
