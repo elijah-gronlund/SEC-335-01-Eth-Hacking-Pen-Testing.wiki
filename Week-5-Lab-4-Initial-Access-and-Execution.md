@@ -210,8 +210,11 @@ Still auto closes on me even after rolling back
 
 
 ### How this technique achieves persistence and evasion 
-- 
+- Backdoor executables are able to achieve persistence by using the legitimate software that all users on windows already have installed and trusted, an attacker can take these legitimate binary's and inject a malicious payload into them. For this example I used PuTTy. The payload will still run like normal and execute. The way it maintains evasion is because its binary structure did not change. 
 
 ### Why is it difficult for antivirus software to detect backdoored executables? 
+- Signature based sees that these are so similar to legitimate binary's that the anti virus software fails to detect them because it recognizes them as legitimate binary's 
+- For heuristic detection it gets confused due to the functionality of the binary and how legitimate it looks. 
 ### How could an attacker distribute a backdoored executable at scale?
+
 ### What is the risk of using unsigned or unverified software from third-party sources?
