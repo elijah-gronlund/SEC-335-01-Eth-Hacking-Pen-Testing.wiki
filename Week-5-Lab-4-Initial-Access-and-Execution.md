@@ -369,4 +369,4 @@ T1069.001 -- Permission Groups Discovery: Local Groups
 ---
 
 
-# [Enumeration](url)
+# [Enumeration](https://drive.google.com/file/d/1QUsLG8fqm3i-HZRG1trm6jp2MHO9EyqQ/view?usp=drive_link)
