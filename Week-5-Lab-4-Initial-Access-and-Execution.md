@@ -389,10 +389,24 @@ How does the getuid output confirm the stolen credential attack was successful?
 
 It informs you what the Meterpreter session is currently running as so if it runs as the "NT SYSTEM/AUTHORITY" it means it is currently working since it runs as a privileged account. 
 
-### Task 4 
+## Task 4 
 ---
 Command 
 ```
 xfreerdp3 /v:<ip-of-target> /u:<username /p:<password> /dynamic-resolution
 ```
-Video of connection: 
+
+### Enable RDP on Windows 10 VM
+Enable Remote Desktop via System Properties, Group Policy, or the registry/firewall command below.
+```
+REG ADD "HKLM\System\CurrentControlSet\Control\Terminal Server" /v fDenyTSConnections /t REG_DWORD /d 0 /f
+netsh advfirewall firewall set rule group="remote desktop" new enable=yes
+```
+### Verify RDP is listening on 3389
+```
+netstat -an | findstr 3389
+```
+### Connect from the attack VM with xfeerdp3 
+```
+xfreerdp3 /u:champuser /p:<CHAMPUSER_PASSWORD> /v:<WINDOWS_10_VM_IP> /cert:ignore
+```
