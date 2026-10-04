@@ -346,7 +346,7 @@ T1082 -- System Information Discovery
 
 **Command:** arp -a (Window shell command, run shell first)
 
-**What it reveals to a hacker88
+**What it reveals to a hacker**
 
 It tells the hacker what neighboring hosts recently contacted the machine
 
@@ -370,3 +370,12 @@ T1069.001 -- Permission Groups Discovery: Local Groups
 
 
 # [Enumeration](https://drive.google.com/file/d/1QUsLG8fqm3i-HZRG1trm6jp2MHO9EyqQ/view?usp=drive_link)
+
+### Questions to Answers 
+
+**Why would you use reverse_https instead of reverse_tcp?**
+
+
+Why is using a non-default port important for operational security? 
+Which of the 9 enumeration commands revealed the most valuable information for lateral movement and why? 
+How does the getuid output confirm the stolen credential attack was successful?
