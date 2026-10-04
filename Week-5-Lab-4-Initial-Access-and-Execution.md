@@ -375,7 +375,24 @@ T1069.001 -- Permission Groups Discovery: Local Groups
 
 **Why would you use reverse_https instead of reverse_tcp?**
 
+You can use it in order to blend in with the regular traffic, this is also a way to help bypass firewalls. It also will help to encrypt traffic 
 
-Why is using a non-default port important for operational security? 
+**Why is using a non-default port important for operational security?**
+
+It is important for operational security because often a hacker will check those default ports, so if use use a non-default port then it will help to prevent hackers from finding those simple and basic ports. 
+
 Which of the 9 enumeration commands revealed the most valuable information for lateral movement and why? 
+
+"net localgroup administrators" This reveals domain accounts and local admins. This is perfect for lateral movement as it gives the hacker a very easy list of accounts to target in order to gain more control. 
+
 How does the getuid output confirm the stolen credential attack was successful?
+
+It informs you what the Meterpreter session is currently running as so if it runs as the "NT SYSTEM/AUTHORITY" it means it is currently working since it runs as a privileged account. 
+
+### Task 4 
+---
+Command 
+```
+xfreerdp3 /v:<ip-of-target> /u:<username /p:<password> /dynamic-resolution
+```
+Video of connection: 
