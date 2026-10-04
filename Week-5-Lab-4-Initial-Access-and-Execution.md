@@ -269,6 +269,7 @@ It would tell the hacker the Local IP, subnet, gateway, and DNS
 **MITRE ATT&CK**
 
 T1082 -- System Network Configuration Discovery
+
 ---
 
 **Command:** sysinfo (meterpreter built in)
@@ -280,6 +281,7 @@ It would tell the hacker the OS name, arch, hostname, and domain
 **MITRE ATT&CK**
 
 T1082 -- System Information Discovery
+
 ---
 
 **Command:** ps (meterpreter built in)
@@ -291,6 +293,7 @@ It tells the hacker what processes are running and who the owners of those proce
 **MITRE ATT&CK**
 
 T1057 -- Process Discovery
+
 ---
 
 **Command:** netstat -an (Window shell command, run shell first)
@@ -302,6 +305,7 @@ It tells the hacker what active and listening connections and ports for those co
 **MITRE ATT&CK**
 
 T1049 -- System Network Connections Discovery
+
 ---
 
 **Command:** getuid (meterpreter built in)
@@ -313,7 +317,9 @@ It tells the hacker who they are running as, it would let them know the privileg
 **MITRE ATT&CK**
 
 T1033 -- System Owner/User Discovery
+
 ---
+
 **Command:** getprivs (meterpreter built in)
 
 **What it reveals to a hacker**
@@ -322,7 +328,7 @@ This shows the privileges that your current token holds, some privileges are exp
 
 **MITRE ATT&CK**
 
--- No discovery technique that I could find, but T1134 -- Access Token Manipulation (This describes the abuse not discovery)
+T1134 -- Access Token Manipulation (This describes the abuse not discovery)
 
 ---
 
