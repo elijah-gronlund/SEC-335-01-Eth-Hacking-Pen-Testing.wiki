@@ -411,3 +411,21 @@ netstat -an | findstr 3389
 xfreerdp3 /u:champuser /p:<CHAMPUSER_PASSWORD> /v:<WINDOWS_10_VM_IP> /cert:ignore
 ```
 [Remote Desktop](https://drive.google.com/file/d/1GWIVMGIAx-P_--9WUTYA35C39L_kgul5/view?usp=drive_link)
+
+---
+**Explanation of how RDP is used by threat actors for initial access and lateral movement:**
+A threat actor can use stolen credentials in order to gain access to a machine. RDP gives them a fully interactive graphical session that looks identical to a legitimate remote administrator logging in. RDP is widely used in businesses so often it goes under the radar as a normal tool. From here the threat actor can do whatever he pleases on the machine browse files run GUI tools, they can also move to other systems on the account to blend into regular remote work.
+
+**The MITRE ATT&CK technique ID:** T1021.001 (Remote Services: Remote Desktop Protocol) — related: T1078 (Valid Accounts, the compromised champuser credentials used to authenticate)
+
+---
+
+### Questions to answer 
+
+1. How does an RDP session differ from a Meterpreter session in terms of attacker capabilities?
+
+
+Why is RDP a preferred method for attackers who want to interact with a graphical environment? 
+What network monitoring indicators would suggest unauthorized RDP access?
+How can organizations restrict RDP access to reduce the attack surface?
+
