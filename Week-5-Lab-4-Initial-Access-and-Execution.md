@@ -410,3 +410,4 @@ netstat -an | findstr 3389
 ```
 xfreerdp3 /u:champuser /p:<CHAMPUSER_PASSWORD> /v:<WINDOWS_10_VM_IP> /cert:ignore
 ```
+[Remote Desktop](https://drive.google.com/file/d/1GWIVMGIAx-P_--9WUTYA35C39L_kgul5/view?usp=drive_link)
