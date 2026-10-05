@@ -413,8 +413,8 @@ xfreerdp3 /u:champuser /p:<CHAMPUSER_PASSWORD> /v:<WINDOWS_10_VM_IP> /cert:ignor
 [Remote Desktop](https://drive.google.com/file/d/1GWIVMGIAx-P_--9WUTYA35C39L_kgul5/view?usp=drive_link)
 
 ---
-**Explanation of how RDP is used by threat actors for initial access and lateral movement:**
-A threat actor can use stolen credentials in order to gain access to a machine. RDP gives them a fully interactive graphical session that looks identical to a legitimate remote administrator logging in. RDP is widely used in businesses so often it goes under the radar as a normal tool. From here the threat actor can do whatever he pleases on the machine browse files run GUI tools, they can also move to other systems on the account to blend into regular remote work.
+**Explanation of how RDP is used by attackers for initial access and lateral movement:**
+An attacker can use stolen credentials in order to gain access to a machine. RDP gives them a fully interactive graphical session that looks identical to a legitimate remote administrator logging in. RDP is widely used in businesses so often it goes under the radar as a normal tool. From here the attacker can do whatever he pleases on the machine browse files run GUI tools, they can also move to other systems on the account to blend into regular remote work.
 
 **The MITRE ATT&CK technique ID:** T1021.001 (Remote Services: Remote Desktop Protocol) — related: T1078 (Valid Accounts, the compromised champuser credentials used to authenticate)
 
@@ -422,10 +422,18 @@ A threat actor can use stolen credentials in order to gain access to a machine. 
 
 ### Questions to answer 
 
-1. How does an RDP session differ from a Meterpreter session in terms of attacker capabilities?
+**1. How does an RDP session differ from a Meterpreter session in terms of attacker capabilities?**
 
+RDP is different because it provides a full graphical desktop that is identical to sitting at the machine itself. Using RDP instead of Meterpreter makes it harder to script or automate across multiple hosts. It also creates visible interactive logon session. This could be noticed by the user. Meterpreter is one that allows the attacker to do much more. Using Meterpreter you can script and automate exploits. You can also run in the background without an interactive desktop session, and it is much easier to chain multiple compromised hosts at once.
 
-Why is RDP a preferred method for attackers who want to interact with a graphical environment? 
-What network monitoring indicators would suggest unauthorized RDP access?
-How can organizations restrict RDP access to reduce the attack surface?
+**2. Why is RDP a preferred method for attackers who want to interact with a graphical environment?**
 
+Certain tasks that an attacker may want to use are much faster to do will using a GUI, for example browsing an unfamiliar file structure, using GUI only internal tools, or navigating software that has no scriptable interface. RDP is able to provide this for attacker. It is able to replicate the legitimate user or admin without needing to translate every action into the cli equivalent. 
+
+**3. What network monitoring indicators would suggest unauthorized RDP access?**
+
+Logons during non business hours or from an IP that is unknown or unfamiliar. Also spikes in failed RDP authentication attempts (possible brute forcing), one account authenticating via RDP to many different hosts in a short period of time. Also RDP logon followed by suspicious activity or events. 
+
+**4. How can organizations restrict RDP access to reduce the attack surface?**
+
+Disable RDP on hosts that do not need it, make sure to never expose RDP directly to the internet, make sure you require VPN or RDP jump boxes. Also require multi factor authentication for logon. Restrict the IPs that are allowed in via the firewall. and enforce strong password requirements on accounts. Make sure you have monitoring set up for RDP events especially for any privileged accounts. 
