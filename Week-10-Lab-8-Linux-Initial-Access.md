@@ -33,3 +33,9 @@ Verify Easytier works:
 sudo /opt/easytier/easytier-cli peer
 ```
 Expected output: 
+
+
+You should now be able to SSH to your machine
+
+---
+
