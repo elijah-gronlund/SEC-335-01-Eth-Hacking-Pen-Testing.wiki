@@ -82,3 +82,4 @@ Command: `uname -a; hostnamectl`
 What it does: Prints kernel, architecture, OS, and machine identity.
 Reveals: OS/kernel version to match against known exploits; hostname for context.
 MITRE: T1082
+
