@@ -343,6 +343,9 @@
 
 
 # Enumeration Script 
+
+Script name: `enumerate.sh`
+
 ```
 # Runs all 32 commands and writes each to its own file in /tmp/enumeration/.
 OUT=/tmp/enumeration
