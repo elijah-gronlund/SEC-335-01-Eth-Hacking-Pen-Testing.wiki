@@ -37,5 +37,7 @@ Expected output:
 
 You should now be able to SSH to your machine
 
+<img width="987" height="227" alt="image" src="https://github.com/user-attachments/assets/ecc7a3ce-cbdf-4d66-a891-35b2cb955322" />
+
 ---
 
