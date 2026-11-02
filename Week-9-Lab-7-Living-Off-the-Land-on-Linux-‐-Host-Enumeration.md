@@ -210,12 +210,16 @@
 ### 23. Mounted filesystems and free disk space
 **Command:** `mount; df -h; cat /etc/fstab`
 
+<img width="1232" height="832" alt="image" src="https://github.com/user-attachments/assets/c5a50367-bcda-4f04-8270-f4e1125baba0" />
+
 **What it does:** mount shows currently mounted filesystems and their options, df -h shows capacity and free space, and /etc/fstab lists what mounts at boot. Reading all three shows both the live state and the intended persistent configuration.
 **Reveals:** Network/remote mounts to follow, credentials sometimes stored in fstab options, and which volumes have room to stage stolen data. Mount options like nosuid or noexec also tell the attacker where their tools and SUID tricks won't work.
 **MITRE:** T1082
 
 ### 24. SSH keys, authorized_keys, and config
 **Command:** `ls -la ~/.ssh; cat ~/.ssh/authorized_keys; cat /etc/ssh/sshd_config`
+
+<img width="1100" height="847" alt="image" src="https://github.com/user-attachments/assets/80a5c347-1523-4f01-bd83-f4eb99aff1d6" />
 
 **What it does:** Lists the user's .ssh directory, prints the keys authorized to log in as them, and dumps the SSH server configuration. The config also shows how authentication is enforced server-side.
 **Reveals:** Private keys enable lateral movement to other hosts, and writing to authorized_keys is a clean, password-free persistence method. Settings like PermitRootLogin or PubkeyAuthentication in sshd_config show how hardened (or not) remote access is.
@@ -224,12 +228,16 @@
 ### 25. Password hash store — permissions and readability
 **Command:** `ls -l /etc/shadow; cat /etc/shadow`
 
+<img width="572" height="82" alt="image" src="https://github.com/user-attachments/assets/d47a0faa-069b-49bc-887c-40ef7c41e7cf" />
+
 **What it does:** Checks the permissions on /etc/shadow and attempts to read the password hashes it stores. The file is normally root-only (640 owned by root:shadow), so the cat fails without elevation. The permission check alone is the point even when the read is denied.
 **Reveals:** If shadow is readable, every account's hash can be pulled for offline cracking; the permission check itself confirms whether that misconfiguration exists. The hash format field also shows the algorithm in use, indicating how fast those hashes would crack.
 **MITRE:** T1003.008
 
 ### 26. Authentication events / failed logins
 **Command:** `grep -iE 'fail|invalid' /var/log/auth.log`
+
+<img width="615" height="65" alt="image" src="https://github.com/user-attachments/assets/eeecb519-b966-4665-8aec-d590e002df81" />
 
 **What it does:** Searches the authentication log for failed and invalid login entries. Reading /var/log/auth.log requires root, so as a standard user it's denied here. When accessible it's a running record of every auth attempt against the box.
 **Reveals:** Valid usernames that have been tried, the source IPs of brute-force attempts, and admin login patterns worth blending in with. For an attacker who already has root, the same log is what they'd scrub to cover their tracks.
@@ -238,6 +246,8 @@
 ### 27. Running containers / docker socket permissions
 **Command:** `docker ps; ls -l /var/run/docker.sock`
  
+<img width="707" height="162" alt="image" src="https://github.com/user-attachments/assets/eb9d264c-f3c7-4733-a832-7472d301e99b" />
+
 **What it does:** Lists running containers and checks the permissions on the Docker runtime socket. Docker is not installed and /var/run/docker.sock does not exist on this host. The socket's group ownership is what normally decides who can talk to the daemon.
 **Reveals:** A world-writable or group-accessible docker.sock is a trivial route to root/host escape, since anyone who can reach it can mount the host filesystem into a container. Its absence here rules that whole vector out.
 **MITRE:** T1613, T1611
@@ -245,12 +255,16 @@
 ### 28. SELinux or AppArmor status
 **Command:** `sestatus; getenforce; aa-status`
  
+<img width="705" height="215" alt="image" src="https://github.com/user-attachments/assets/82ee0927-b4fb-42eb-8185-8e68b6d3124f" />
+
 **What it does:** Checks the state of the mandatory access control (MAC) layer. sestatus and getenforce (SELinux) are not installed here, and aa-status (AppArmor) requires root to read its profile state. These layers confine what a process can do even after it's compromised.
 **Reveals:** A permissive or disabled MAC layer removes a major containment barrier, making exploitation and lateral movement far easier. Knowing which system (if any) is enforcing also tells the attacker which bypass techniques they'd need.
 **MITRE:** T1518.001
 
 ### 29. Exported NFS / network file shares
 **Command:** `cat /etc/exports; exportfs -v; showmount -e localhost`
+
+<img width="807" height="183" alt="image" src="https://github.com/user-attachments/assets/6fe0d56e-af1c-46ac-b2d1-ff55ee1486df" />
 
 **What it does:** Lists configured NFS exports and their options. /etc/exports does not exist and both exportfs and showmount are not installed on this host. When present, these show which directories are shared and to which clients.
 **Reveals:** Exports with no_root_squash let a remote root user write files as root on the server, a classic path to full compromise. Nothing is exported here, so this vector is absent on the target.
@@ -260,6 +274,8 @@
 ### 30. Hostname, FQDN, and domain membership
 **Command:** `hostname -f; hostnamectl; cat /etc/hosts; realm list`
 
+<img width="886" height="512" alt="image" src="https://github.com/user-attachments/assets/12a6054f-e4c8-4615-8433-f457c176b1f8" />
+
 **What it does:** Resolves the fully qualified domain name, shows machine identity, lists static host mappings, and checks for an Active Directory/LDAP domain join. realm is not installed on this host. The /etc/hosts entries capture names the box resolves without touching DNS.
 **Reveals:** Domain membership opens enterprise-wide attack paths, since one set of domain credentials may unlock many machines. /etc/hosts entries also hint at internal systems the box talks to that might not appear in DNS at all.
 **MITRE:** T1016, T1082
@@ -268,12 +284,16 @@
 ### 31. World-writable files and directories
 **Command:** `find / -xdev -type d -perm -0002 2>/dev/null; find / -xdev -type f -perm -0002 2>/dev/null`
 
+<img width="1096" height="290" alt="image" src="https://github.com/user-attachments/assets/78aef27e-eccf-477a-8389-58d8f8ff09a0" />
+
 **What it does:** Searches for directories and files writable by any user (-perm -0002), staying on one filesystem (-xdev) so it doesn't wander into /proc or network mounts. This isolates the spots where an unprivileged user can modify content.
 **Reveals:** World-writable scripts or configs that privileged processes read or execute become straightforward escalation and persistence footholds. A world-writable directory in someone's PATH can also be used to plant a malicious binary that a higher-privileged user runs by accident.
 **MITRE:** T1083
 
 ### 32. Files opened by processes
 **Command:** `lsof -nP; lsof +L1`
+
+<img width="1240" height="812" alt="image" src="https://github.com/user-attachments/assets/db833cbe-3269-4807-b3e0-d46231ad95a7" />
 
 **What it does:** lsof -nP lists open file handles (files, sockets, pipes) without slow name lookups; +L1 narrows it to files that have been deleted but are still held open. As a standard user it only sees the current account's own processes.
 **Reveals:** Open logs and sockets map out what each process is touching, and deleted-but-open files often hide running malware or secrets that are still live in memory but gone from disk. Some info was revealed but would be much more useful with root, which would expose every process on the system.
