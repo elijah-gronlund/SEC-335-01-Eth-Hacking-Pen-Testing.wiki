@@ -195,49 +195,49 @@
 **MITRE:** T1518
 
 ### 22. Kernel version and build
-**Command:** uname -a; cat /proc/version
+**Command:** `uname -a; cat /proc/version`
 
 **What it does:** Reports the running kernel release and, from /proc/version, the compiler and build date used to produce it. The build details help pin down exactly which patch level is in use.
 **Reveals:** The precise kernel build needed to pick a matching public privilege-escalation exploit (dirty pipe, dirtycow, etc.). An old build date is a strong signal the box is behind on patches and likely exploitable.
 **MITRE:** T1082
 
 ### 23. Mounted filesystems and free disk space
-**Command:** mount; df -h; cat /etc/fstab
+**Command:** `mount; df -h; cat /etc/fstab`
 
 **What it does:** mount shows currently mounted filesystems and their options, df -h shows capacity and free space, and /etc/fstab lists what mounts at boot. Reading all three shows both the live state and the intended persistent configuration.
 **Reveals:** Network/remote mounts to follow, credentials sometimes stored in fstab options, and which volumes have room to stage stolen data. Mount options like nosuid or noexec also tell the attacker where their tools and SUID tricks won't work.
 **MITRE:** T1082
 
 ### 24. SSH keys, authorized_keys, and config
-**Command:** ls -la ~/.ssh; cat ~/.ssh/authorized_keys; cat /etc/ssh/sshd_config
+**Command:** `ls -la ~/.ssh; cat ~/.ssh/authorized_keys; cat /etc/ssh/sshd_config`
 
 **What it does:** Lists the user's .ssh directory, prints the keys authorized to log in as them, and dumps the SSH server configuration. The config also shows how authentication is enforced server-side.
 **Reveals:** Private keys enable lateral movement to other hosts, and writing to authorized_keys is a clean, password-free persistence method. Settings like PermitRootLogin or PubkeyAuthentication in sshd_config show how hardened (or not) remote access is.
 **MITRE:** T1552.004
 
 ### 25. Password hash store — permissions and readability
-**Command:** ls -l /etc/shadow; cat /etc/shadow
+**Command:** `ls -l /etc/shadow; cat /etc/shadow`
 
 **What it does:** Checks the permissions on /etc/shadow and attempts to read the password hashes it stores. The file is normally root-only (640 owned by root:shadow), so the cat fails without elevation. The permission check alone is the point even when the read is denied.
 **Reveals:** If shadow is readable, every account's hash can be pulled for offline cracking; the permission check itself confirms whether that misconfiguration exists. The hash format field also shows the algorithm in use, indicating how fast those hashes would crack.
 **MITRE:** T1003.008
 
 ### 26. Authentication events / failed logins
-**Command:** grep -iE 'fail|invalid' /var/log/auth.log
+**Command:** `grep -iE 'fail|invalid' /var/log/auth.log`
 
 **What it does:** Searches the authentication log for failed and invalid login entries. Reading /var/log/auth.log requires root, so as a standard user it's denied here. When accessible it's a running record of every auth attempt against the box.
 **Reveals:** Valid usernames that have been tried, the source IPs of brute-force attempts, and admin login patterns worth blending in with. For an attacker who already has root, the same log is what they'd scrub to cover their tracks.
 **MITRE:** T1087.001
 
 ### 27. Running containers / docker socket permissions
-**Command:** docker ps; ls -l /var/run/docker.sock
+**Command:** `docker ps; ls -l /var/run/docker.sock`
  
 **What it does:** Lists running containers and checks the permissions on the Docker runtime socket. Docker is not installed and /var/run/docker.sock does not exist on this host. The socket's group ownership is what normally decides who can talk to the daemon.
 **Reveals:** A world-writable or group-accessible docker.sock is a trivial route to root/host escape, since anyone who can reach it can mount the host filesystem into a container. Its absence here rules that whole vector out.
 **MITRE:** T1613, T1611
 
 ### 28. SELinux or AppArmor status
-**Command:** sestatus; getenforce; aa-status
+**Command:** `sestatus; getenforce; aa-status`
  
 **What it does:** Checks the state of the mandatory access control (MAC) layer. sestatus and getenforce (SELinux) are not installed here, and aa-status (AppArmor) requires root to read its profile state. These layers confine what a process can do even after it's compromised.
 **Reveals:** A permissive or disabled MAC layer removes a major containment barrier, making exploitation and lateral movement far easier. Knowing which system (if any) is enforcing also tells the attacker which bypass techniques they'd need.
