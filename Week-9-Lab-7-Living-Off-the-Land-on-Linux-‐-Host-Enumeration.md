@@ -183,6 +183,8 @@
 ### 20. Installed security tools / EDR agents
 **Command:** `ps aux | grep -iE 'falcon|crowd|clamav|wazuh|osquery|auditd'; systemctl list-units --type=service | grep -iE 'falcon|crowd|clamav|wazuh|osquery|auditd'`
 
+<img width="892" height="102" alt="image" src="https://github.com/user-attachments/assets/400a2ae7-fde0-435a-88c7-61c816ff180a" />
+
 **What it does:** Greps both the running process list and the systemd service list (case-insensitive) for the names of common EDR and monitoring agents. Checking processes and services together catches tools that are installed but not currently running.
 **Reveals:** What defensive tooling is watching the host, so the attacker can plan to evade, blind, or disable it before acting. An absence of any agent is equally valuable because it means actions are far less likely to be logged or alerted on.
 **MITRE:** T1518.001
@@ -190,12 +192,16 @@
 ### 21. Installed software package inventory
 **Command:** `dpkg -l`
 
+<img width="866" height="797" alt="image" src="https://github.com/user-attachments/assets/d8cc0f17-964a-41ed-b6db-94d49524d623" />
+
 **What it does:** Lists every package installed through the Debian package manager along with its version and a short description. It's a complete software bill of materials for the host in one command.
 **Reveals:** Outdated or known-vulnerable packages to exploit, and installed interpreters/tools the attacker can live off of. Knowing the exact versions lets the attacker line up specific CVEs rather than guessing.
 **MITRE:** T1518
 
 ### 22. Kernel version and build
 **Command:** `uname -a; cat /proc/version`
+
+<img width="882" height="132" alt="image" src="https://github.com/user-attachments/assets/a6441db1-cb39-4b63-91c4-e2b4719fe4f7" />
 
 **What it does:** Reports the running kernel release and, from /proc/version, the compiler and build date used to produce it. The build details help pin down exactly which patch level is in use.
 **Reveals:** The precise kernel build needed to pick a matching public privilege-escalation exploit (dirty pipe, dirtycow, etc.). An old build date is a strong signal the box is behind on patches and likely exploitable.
