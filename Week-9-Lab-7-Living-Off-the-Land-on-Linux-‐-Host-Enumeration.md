@@ -6,8 +6,16 @@
 
 **Command:** `id`
 
+<img width="687" height="47" alt="image" src="https://github.com/user-attachments/assets/f32b3e75-e493-49c5-ab65-a22c946069f3" />
+
+**What it does:** Prints the current account's username, numeric UID/GID, and every supplementary group it belongs to. It's almost always the first command run on a fresh shell because it defines the account's identity and the boundaries of what it can touch. Everything from here is interpreted through the privileges this one line confirms.
+**Reveals:** Group memberships like sudo, docker, or adm immediately flag privilege-escalation paths, and a UID of 0 means the attacker already has full root control. Even the absence of interesting groups tells the attacker how much escalation work is still ahead.
+**MITRE:** T1033, T1087.001
+
 ### 2. Running Processes 
 **Command:** `ps aux`
+
+<img width="742" height="572" alt="image" src="https://github.com/user-attachments/assets/4ceafff1-bca5-45a2-b819-83c193080088" />
 
 **What it does:** This lists every running process with user, PID, and full command line.
 **Reveals:** What services to target, credentials passed on command lines, and which security agents are running.
@@ -16,12 +24,18 @@
 ### 3. Open network sockets and connections  
 **Command:** `ss -tulpn`
 
+<img width="765" height="586" alt="image" src="https://github.com/user-attachments/assets/4c23bfa0-d6b8-4592-9f97-a52a7b9a6fdb" />
+
+
 **What it does:** Shows listening TCP/UDP sockets plus the owning process/PID.
 **Reveals:** Exposed services and ports, and active connections for lateral-movement targeting.
 **MITRE:** T1049
 
 ### 4. Running services
 **Command:** `systemctl list-units --type=service --state=running`
+
+<img width="1055" height="586" alt="image" src="https://github.com/user-attachments/assets/8cf63cba-6480-4246-
+859a-a3f69f6fccfa" />
 
 **What it does:** Lists active systemd services.
 **Reveals:** What the host does (web, db, SMB) and which services could be abused for persistence.
@@ -30,12 +44,18 @@
 ### 5. All local user accounts 
 **Command:** `cat /etc/passwd`
 
+<img width="928" height="511" alt="image" src="https://github.com/user-attachments/assets/8c38f9f0-942e-4384-9acd-661fc7fb8f38" />
+
+
 **What it does:** Dumps every local account, its UID, home dir, and login shell.
 **Reveals:** Valid usernames for targeting, service accounts, and who has a real shell.
 **MITRE:** T1087.001
 
 ### 6. All local groups
 **Command:** `cat /etc/group`
+
+<img width="495" height="546" alt="image" src="https://github.com/user-attachments/assets/c7e652da-51a7-4fe5-a062-7dea3279711d" />
+
 
 **What it does:** Lists all local groups and their members.
 **Reveals:** High-value group memberships (sudo, docker, adm) that grant elevated access(in this screenshot: syslog, ubuntu, tcarpenter, rnovelli, nkatz).
@@ -44,6 +64,8 @@
 ### 7. Users in the sudo (administrators) group
 **Command:** `getent group sudo`
 
+<img width="506" height="52" alt="image" src="https://github.com/user-attachments/assets/673c9e96-e276-4e69-94b4-0ca1fbd7753c" />
+
 **What it does:** Shows the members of the admin group.
 **Reveals:** Exactly which accounts can escalate to root, accounts worth compromising.
 **MITRE:** T1069.001
@@ -51,12 +73,16 @@
 ### 8. Network configuration (IP, gateway, DNS)
 **Command:** `ip addr; ip route; cat /etc/resolv.conf`
 
+<img width="1073" height="772" alt="image" src="https://github.com/user-attachments/assets/9201f1fe-0c8c-4f02-a56b-382f1c2c5e69" />
+
 **What it does:** Shows interfaces/IPs, routing table, and DNS servers.
 **Reveals:** Internal subnets and gateways to pivot into, plus internal DNS infrastructure.
 **MITRE:** T1016
 
 ### 9. Firewall policies
-**Command:** `sudo iptables -L -n -v`
+**Command:** `iptables -L -n -v`
+
+<img width="1093" height="62" alt="image" src="https://github.com/user-attachments/assets/1db01725-ea06-46c3-8c56-dc47e32eee3e" />
 
 **What it does:** Prints firewall rule chains and counters.
 **Reveals:** Which ports/egress paths are allowed. Useful for choosing C2 and exfil channels. Requires root so could not execute.
@@ -65,6 +91,8 @@
 ### 10. ARP table
 **Command:** `ip neigh`
 
+<img width="633" height="42" alt="image" src="https://github.com/user-attachments/assets/3750df72-b012-436c-a7d2-59005cd24dd2" />
+
 **What it does:** Lists recently contacted neighbors (IP↔MAC).
 **Reveals:** Other live hosts on the segment for lateral movement.
 **MITRE:** T1016, T1018
@@ -72,12 +100,16 @@
 ### 11. SMB sessions
 **Command:** `sudo smbstatus`
 
+<img width="660" height="117" alt="image" src="https://github.com/user-attachments/assets/62aefc28-9eee-42a1-b41d-4ba80c1f7b73" />
+
 **What it does:** Shows active Samba sessions, connections, and locked files. Samba is not installed so doesn't show anything.
 **Reveals:** Connected users and shared resources; absence/error documents SMB isn't present.
 **MITRE:** T1049
 
 ### 12. System information
 **Command:** `uname -a; hostnamectl`
+
+<img width="1117" height="260" alt="image" src="https://github.com/user-attachments/assets/220a6609-5a9a-4225-b7f7-ea51c65f03fb" />
 
 **What it does:** Prints kernel, architecture, OS, and machine identity.
 **Reveals:** OS/kernel version to match against known exploits; hostname for context.
@@ -88,12 +120,16 @@
 ### 13. Sudo privileges incl NOPASSWD
 **Command:** `sudo -l`
 
+<img width="1067" height="153" alt="image" src="https://github.com/user-attachments/assets/d8f658f9-3c31-4c36-ae8c-154a1d7f7fb0" />
+
 **What it does:** Lists the sudo rules that apply to the current user — which commands can be run as root and whether a password is required. It reads straight from the sudoers policy, so it reflects exactly what the account is allowed.
 **Reveals:** NOPASSWD entries or sudo rights on exploitable binaries (GTFOBins) are a direct, often instant path to root. Even a single allowed command like an editor, interpreter, or archive tool is frequently enough to spawn a root shell.
 **MITRE:** T1069.001, T1548.003
 
 ### 14. Logged-in users, sessions, login history
 **Command:** `who; w; last; lastlog`
+
+<img width="826" height="592" alt="image" src="https://github.com/user-attachments/assets/b33a4196-9b23-49c0-a59b-3cd6c0bed3e8" />
 
 **What it does:** who/w show who is logged in right now and what they're doing; last reads the login history from wtmp; lastlog shows each account's most recent login time. Combined, they give both a live view and a historical record of access.
 **Reveals:** Admin activity patterns and source IPs, so an attacker knows when real users are active and when it's safest to operate quietly. The source addresses in last also expose trusted jump boxes or admin workstations that make good pivot targets.
@@ -102,12 +138,16 @@
 ### 15. Shell command history
 **Command:** `cat ~/.bash_history`
 
+<img width="640" height="202" alt="image" src="https://github.com/user-attachments/assets/9b818687-cb16-4b70-a093-cd0810821ce6" />
+
 **What it does:** Prints the saved history of commands typed in previous bash sessions for the current user. It's an unfiltered log of what the account's owner actually did at the shell.
 **Reveals:** Credentials, hostnames, and full command lines users have entered — one of the most common places plaintext secrets and passwords leak. It also documents which other systems the user connects to and the tools they rely on, mapping out the next hops.
 **MITRE:** T1552.003
 
 ### 16. Environment variables
 **Command:** `env`
+
+<img width="1110" height="731" alt="image" src="https://github.com/user-attachments/assets/9d4caf54-9a9f-444e-8987-49646366324a" />
 
 **What it does:** Dumps all environment variables set in the current shell, such as PATH, HOME, and any app-specific settings that got exported. Applications and startup scripts often inject configuration here at runtime.
 **Reveals:** API keys, tokens, and database connection strings are frequently stashed in env vars, making this a quick credential-harvesting win. A modified PATH can also expose a writable directory that's searched before the system ones, which is itself an escalation angle.
@@ -116,6 +156,8 @@
 ### 17. SUID and SGID binaries
 **Command:** `find / -perm -4000 -type f 2>/dev/null; find / -perm -2000 -type f 2>/dev/null`
 
+<img width="1018" height="312" alt="image" src="https://github.com/user-attachments/assets/0ae2ba5b-ec38-4f36-95e5-876507b1d001" />
+
 **What it does:** Walks the whole filesystem for files with the SUID (4000) or SGID (2000) bit set, which run with the owner's or group's privileges regardless of who launches them; errors are hidden with 2>/dev/null. This surfaces programs that quietly cross privilege boundaries.
 **Reveals:** Non-standard or custom SUID binaries are prime local privilege-escalation candidates, especially any listed on GTFOBins. Comparing the results against a stock system quickly highlights anything that shouldn't be there.
 **MITRE:** T1083, T1548.001
@@ -123,12 +165,16 @@
 ### 18. File capabilities
 **Command:** `getcap -r / 2>/dev/null`
 
+<img width="1117" height="251" alt="image" src="https://github.com/user-attachments/assets/f7f55d44-e026-4658-8950-ab4d1fc62899" />
+
 **What it does:** Recursively lists binaries that have Linux capabilities attached — a finer-grained way to grant specific root powers to a program without making it fully SUID. Capabilities are easy for admins to overlook, so they often go unaudited.
 **Reveals:** Capabilities like cap_setuid or cap_dac_override on the wrong binary allow privilege escalation even when no classic SUID binary is available. Because they're less obvious than SUID bits, they're a favorite for finding overlooked escalation paths.
 **MITRE:** T1083
 
 ### 19. Scheduled tasks: cron + systemd timers
 **Command:** `crontab -l; cat /etc/crontab; ls -la /etc/cron.*; systemctl list-timers --all`
+
+<img width="1090" height="843" alt="image" src="https://github.com/user-attachments/assets/7d12a52c-52c2-4fb1-8285-b64dd5d81486" />
 
 **What it does:** Enumerates scheduled work from every source — the user's own crontab, the system crontab, the cron.* drop-in directories, and systemd timer units. Checking all of them avoids missing jobs that live outside the main crontab.
 **Reveals:** A script that runs on a schedule as root, if it's writable or sits in a writable directory, is both an escalation vector and a reliable persistence mechanism. The schedule itself also tells the attacker how long they'd wait for their payload to fire.
