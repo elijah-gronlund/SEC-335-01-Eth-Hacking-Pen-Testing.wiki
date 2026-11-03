@@ -467,8 +467,21 @@ ls -la "$OUT"
 
 ---
 ### Now we can start the compression process 
-First create the archive 
+- First create the archive 
 
 ````
 mkdir -p /tmp/submit && cp ~/tmp/enumeration/*.txt /tmp/submit/
-tar -czvf ~/enumeration.tar.gz -C /tmp submit
+tar -czvf ~/output.tar.gz -C /tmp submit
+```
+
+- Archive the directory 
+```
+tar -czvf ~/output.tar.gz -C ~ output
+```
+
+- Verify the archive 
+```
+ls -lh ~/output.tar.gz
+tar -tzf ~/output.tar.gz | wc -l
+mkdir -p /tmp/extract_test && tar -xzf ~/output.tar.gz -C /tmp/extract_test
+```
