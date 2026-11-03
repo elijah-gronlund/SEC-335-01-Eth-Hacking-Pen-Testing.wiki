@@ -100,3 +100,11 @@ sessions -i 1
 |`sysinfo`|Y|<img width="352" height="147" alt="image" src="https://github.com/user-attachments/assets/2f2fe9a1-fa6e-4985-bc13-fa4ee052effe" />|
 |`getprivis`|N|<img width="810" height="42" alt="image" src="https://github.com/user-attachments/assets/2e4e582b-5970-46e0-8c0c-9e8f49fdfd36" />|
 |'ps'|Y|<img width="620" height="322" alt="image" src="https://github.com/user-attachments/assets/8c3b143a-3fbd-4c90-84d0-b1d79fef06db" />|
+|-|-|-|
+|-|-|-|
+
+# Backdoor a .deb Package 
+
+### First step is to download a `.deb` package, for this lab I will be using `waveterm-linux-amd64-0.14.5.deb`
+
+
