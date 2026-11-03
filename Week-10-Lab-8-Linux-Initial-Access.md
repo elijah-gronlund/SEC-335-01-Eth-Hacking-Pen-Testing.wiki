@@ -107,4 +107,5 @@ sessions -i 1
 
 ### First step is to download a `.deb` package, for this lab I will be using `waveterm-linux-amd64-0.14.5.deb`
 
-
+- You can simply do this by going to there website [.deb download](https://www.waveterm.dev/download)
+Specifically look for the `.deb` 
