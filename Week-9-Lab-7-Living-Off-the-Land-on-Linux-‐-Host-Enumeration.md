@@ -473,6 +473,8 @@ ls -la "$OUT"
 mkdir -p /tmp/submit && cp ~/tmp/enumeration/*.txt /tmp/submit/
 tar -czvf ~/output.tar.gz -C /tmp submit
 ```
+<img width="1100" height="276" alt="image" src="https://github.com/user-attachments/assets/a0f1ea9c-bd09-48f3-9f32-75e4238bc570" />
+<img width="602" height="703" alt="image" src="https://github.com/user-attachments/assets/ff68f23a-4072-4fcb-812a-869f9fe50022" />
 
 - Archive the directory 
 
