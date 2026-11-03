@@ -450,3 +450,25 @@ grep -iE 'fail|invalid' /var/log/auth.log > "$OUT/26_auth_events" 2>&1
 echo "Done. 32 files written to $OUT:"
 ls -la "$OUT"
 ```
+
+# Compression 
+
+## First step is to run the script
+```
+./enumerate.sh
+```
+
+<img width="811" height="855" alt="image" src="https://github.com/user-attachments/assets/0cf5f642-8453-4c80-a821-3837d4eb55bb" />
+
+---
+
+### The verify that it worked and check the directory
+<img width="1085" height="210" alt="image" src="https://github.com/user-attachments/assets/7a8b0ce9-5c7e-4216-b29f-e3a7934eeb20" />
+
+---
+### Now we can start the compression process 
+First create the archive 
+
+````
+mkdir -p /tmp/submit && cp ~/tmp/enumeration/*.txt /tmp/submit/
+tar -czvf ~/enumeration.tar.gz -C /tmp submit
