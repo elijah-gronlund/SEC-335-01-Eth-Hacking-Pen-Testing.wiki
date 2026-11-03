@@ -96,11 +96,7 @@ sessions -i 1
 
 |Meterpreter Command| Worked in Linux? (Y/N)| Notes|
 |-|-|-|
-|`getuid`|Y|
-<img width="265" height="38" alt="image" src="https://github.com/user-attachments/assets/d5aa3b11-71e8-4186-a774-3c1f31c3fa7d" />|
-|`sysinfo`|Y|
-<img width="520" height="118" alt="image" src="https://github.com/user-attachments/assets/77007e5d-5f57-4e3a-99bc-a93aa247f725" />|
-|`getprivis`|N|
-<img width="815" height="52" alt="image" src="https://github.com/user-attachments/assets/dbb73a07-d1c6-4b1e-8367-074d475eaf4c" />|
-|'ps'|Y|
-<img width="642" height="337" alt="image" src="https://github.com/user-attachments/assets/cb3d9a13-d35d-4976-9903-f9a0f02acaea" />|
+|`getuid`|Y|<img width="262" height="43" alt="image" src="https://github.com/user-attachments/assets/6b469f6d-d6d8-43cc-8fde-37c7b6473a19" />|
+|`sysinfo`|Y|<img width="352" height="147" alt="image" src="https://github.com/user-attachments/assets/2f2fe9a1-fa6e-4985-bc13-fa4ee052effe" />|
+|`getprivis`|N|<img width="810" height="42" alt="image" src="https://github.com/user-attachments/assets/2e4e582b-5970-46e0-8c0c-9e8f49fdfd36" />|
+|'ps'|Y|<img width="620" height="322" alt="image" src="https://github.com/user-attachments/assets/8c3b143a-3fbd-4c90-84d0-b1d79fef06db" />|
