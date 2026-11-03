@@ -489,3 +489,8 @@ ls -lh ~/output.tar.gz
 tar -tzf ~/output.tar.gz | wc -l
 mkdir -p /tmp/extract_test && tar -xzf ~/output.tar.gz -C /tmp/extract_test
 ```
+
+<img width="865" height="211" alt="image" src="https://github.com/user-attachments/assets/aee06e02-4b5c-4e18-8cc2-8d814098b282" />
+
+
+<img width="722" height="125" alt="image" src="https://github.com/user-attachments/assets/449dd91b-5437-46a5-897f-fffe4847cded" />
