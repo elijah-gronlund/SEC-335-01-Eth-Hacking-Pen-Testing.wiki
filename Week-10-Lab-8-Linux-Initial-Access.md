@@ -110,3 +110,5 @@ sessions -i 1
 - You can simply do this by going to there website [.deb download](https://www.waveterm.dev/download)
 Specifically look for the `.deb` 
 
+
+
