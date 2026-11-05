@@ -190,3 +190,27 @@ sessions
 
 <img width="817" height="285" alt="image" src="https://github.com/user-attachments/assets/828008af-d71c-446e-8ba3-f1d62e028648" />
 
+
+### Document and clean up 
+
+
+|Check | Result|
+|-- | --|
+|ELF payload session | session 1, tcarpenter @ ws-21|
+|Enumeration table | six rows filled, 5 Y / 1 N|
+|Backdoored .deb | install was silent, session came back as root|
+|ssh_login session | session 4, shell as tcarpenter (sudo)|
+|Payload removed | /dev/shm/runrun deleted|
+|No strays | ps aux shows no payload processes|
+
+Teardown 
+```
+# ws-21
+sudo rm -f /dev/shm/runrun
+ps aux | grep -iE 'runrun|backdoor' | grep -v grep || echo "No payload processes running"
+sudo dpkg -r cowsay
+rm -f /tmp/backdoor
+# Kali (msfconsole)
+sessions -K
+jobs -K
+```
