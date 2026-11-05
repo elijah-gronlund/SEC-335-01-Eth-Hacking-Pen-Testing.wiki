@@ -110,5 +110,16 @@ sessions -i 1
 - You can simply do this by going to there website [.deb download](https://www.waveterm.dev/download)
 Specifically look for the `.deb` 
 
+### Once it is downloaded then you can unpack it and open its directory 
+
+```
+dpkg-deb -R waveterm-linux-amd64-0.14.5.deb waveterm-linux-amd64-0.14.5
+cd waveterm-linux-amd64-0.14.5
+cd DEBIAN/
+ls
+```
+<img width="771" height="130" alt="image" src="https://github.com/user-attachments/assets/b9cbc3a8-f772-4d9a-862e-10f48ec2175f" />
+<img width="685" height="267" alt="image" src="https://github.com/user-attachments/assets/a2cdf5a9-78bd-4d52-af77-aa1522ee09c5" />
+
 
 
