@@ -214,3 +214,6 @@ rm -f /tmp/backdoor
 sessions -K
 jobs -K
 ```
+
+<img width="572" height="315" alt="image" src="https://github.com/user-attachments/assets/5af16931-d913-448f-aeae-c61158f121f0" />
+<img width="832" height="182" alt="image" src="https://github.com/user-attachments/assets/0c46db84-08e9-40e3-bcd0-9b9e28a572e9" />
